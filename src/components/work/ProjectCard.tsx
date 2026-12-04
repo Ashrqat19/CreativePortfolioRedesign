@@ -119,7 +119,7 @@ export default function ProjectCard({
         <div className="mt-6 flex items-start justify-between gap-6">
           <div className="min-w-0">
             <p className="mono-label text-ink/50">{project.category}</p>
-            <h3 className="mt-2.5 text-[clamp(2rem,3.8vw,3.9rem)] font-[800] uppercase leading-[0.88] tracking-[-0.055em] rtl:font-bold rtl:leading-[1.25]">
+            <h3 className="mt-2.5 text-[clamp(2rem,3.8vw,3.9rem)] font-[800] uppercase leading-[0.9] tracking-[-0.02em] rtl:font-bold rtl:leading-[1.25]">
               {project.name}
             </h3>
             <p className="mono-label mt-3 text-ink/70">

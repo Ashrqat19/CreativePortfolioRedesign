@@ -53,7 +53,7 @@ export default function Achievements() {
                   prefix={metric.prefix}
                   suffix={metric.suffix}
                   delay={i * 0.12}
-                  className="text-[clamp(4rem,8vw,10rem)] font-[800] leading-[0.8] tracking-[-0.065em] text-electric"
+                  className="text-[clamp(4rem,8vw,10rem)] font-[800] leading-[0.82] tracking-[-0.025em] text-electric"
                 />
                 {metric.trail && <span className="mono-label mt-[0.55em] text-ink/60">{metric.trail}</span>}
               </dd>

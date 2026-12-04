@@ -109,12 +109,12 @@ function CaseStudyPanel({
             <p className="mono-label text-ink/50">{project.category}</p>
             <h2
               id="case-title"
-              className="mt-4 text-[clamp(3.2rem,11vw,12rem)] font-[800] uppercase leading-[0.82] tracking-[-0.07em] rtl:font-bold rtl:leading-[1.2]"
+              className="mt-4 text-[clamp(3.2rem,11vw,12rem)] font-[800] uppercase leading-[0.84] tracking-[-0.03em] rtl:font-bold rtl:leading-[1.2]"
             >
               {project.name}
             </h2>
             <div className="mt-10 grid gap-10 md:mt-14 md:grid-cols-12">
-              <p className="text-[clamp(1.3rem,2.2vw,2.2rem)] font-medium leading-[1.2] tracking-[-0.03em] md:col-span-7 rtl:leading-[1.65]">
+              <p className="text-[clamp(1.3rem,2.2vw,2.2rem)] font-medium leading-[1.25] tracking-[-0.01em] md:col-span-7 rtl:leading-[1.65]">
                 {project.description}
               </p>
               <dl className="mono-label grid content-start gap-6 md:col-span-4 md:col-start-9">
@@ -149,7 +149,7 @@ function CaseStudyPanel({
               {project.highlights.map((highlight, i) => (
                 <li
                   key={highlight}
-                  className="flex items-baseline gap-4 border-b border-ink/15 py-5 text-[clamp(1.2rem,2vw,1.9rem)] font-semibold tracking-[-0.03em]"
+                  className="flex items-baseline gap-4 border-b border-ink/15 py-5 text-[clamp(1.2rem,2vw,1.9rem)] font-semibold tracking-[-0.01em]"
                 >
                   <span dir="ltr" className="mono-label text-electric">
                     {pad(i + 1)}
@@ -167,7 +167,7 @@ function CaseStudyPanel({
                   <span aria-hidden="true" className="size-2 rounded-full bg-acid ring-1 ring-ink/20" />
                   {t.caseStudy.status}
                 </p>
-                <p className="mt-5 text-[clamp(1.8rem,3.4vw,3.4rem)] font-[750] uppercase leading-[0.95] tracking-[-0.045em] rtl:font-bold rtl:leading-[1.4]">
+                <p className="mt-5 text-[clamp(1.8rem,3.4vw,3.4rem)] font-[750] uppercase leading-[0.95] tracking-[-0.02em] rtl:font-bold rtl:leading-[1.4]">
                   {t.caseStudy.statusTitle}
                 </p>
                 <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.6] text-ink/65 rtl:leading-[1.85]">{t.caseStudy.statusText}</p>
@@ -194,7 +194,7 @@ function CaseStudyPanel({
               <span className="flex items-center justify-between gap-6">
                 <span
                   className={cn(
-                    'text-[clamp(2.6rem,8vw,9rem)] font-[800] uppercase leading-[0.85] tracking-[-0.065em] transition-transform duration-700 ease-expo group-hover:translate-x-4',
+                    'text-[clamp(2.6rem,8vw,9rem)] font-[800] uppercase leading-[0.86] tracking-[-0.025em] transition-transform duration-700 ease-expo group-hover:translate-x-4',
                     'rtl:font-bold rtl:leading-[1.25] rtl:group-hover:-translate-x-4',
                   )}
                 >

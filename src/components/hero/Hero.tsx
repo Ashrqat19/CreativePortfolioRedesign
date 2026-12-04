@@ -231,7 +231,7 @@ export default function Hero() {
           >
             <p
               data-hero-fade
-              className="text-[clamp(1.5rem,2.5vw,2.6rem)] font-[750] uppercase leading-[0.92] tracking-[-0.045em] md:col-span-4 rtl:font-bold rtl:leading-[1.3]"
+              className="text-[clamp(1.5rem,2.5vw,2.6rem)] font-[750] uppercase leading-[0.94] tracking-[-0.02em] md:col-span-4 rtl:font-bold rtl:leading-[1.3]"
             >
               {t.hero.lines.map((line) => (
                 <span key={line} className="block">

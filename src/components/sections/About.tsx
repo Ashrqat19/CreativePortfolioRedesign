@@ -24,7 +24,7 @@ function Portrait() {
         <span
           aria-hidden="true"
           dir="ltr"
-          className="absolute -bottom-[0.22em] left-[-0.03em] select-none text-[clamp(8rem,16vw,14rem)] font-[800] leading-none tracking-[-0.08em] text-white/[0.07]"
+          className="absolute -bottom-[0.22em] left-[-0.03em] select-none text-[clamp(8rem,16vw,14rem)] font-[800] leading-none tracking-[-0.04em] text-white/[0.07]"
         >
           AM®
         </span>
@@ -54,7 +54,7 @@ function Portrait() {
       </div>
       <span
         aria-hidden="true"
-        className="absolute -top-5 end-5 grid size-20 rotate-[-12deg] place-items-center rounded-full bg-acid text-[24px] font-[800] tracking-[-0.04em] text-ink transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110 md:size-24 md:text-[28px]"
+        className="absolute -top-5 end-5 grid size-20 rotate-[-12deg] place-items-center rounded-full bg-acid text-[24px] font-[800] tracking-[-0.02em] text-ink transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110 md:size-24 md:text-[28px]"
       >
         {t.about.hi}
       </span>
@@ -85,10 +85,10 @@ export default function About() {
             lines={t.about.headline}
             accentFrom={1}
             accentClass="text-acid"
-            className="mt-8 text-[clamp(2.6rem,7vw,8.2rem)] font-[800] uppercase leading-[0.86] tracking-[-0.06em] md:mt-12 rtl:font-bold rtl:leading-[1.25]"
+            className="mt-8 text-[clamp(2.6rem,7vw,8.2rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] md:mt-12 rtl:font-bold rtl:leading-[1.25]"
           />
           <Reveal>
-            <p className="mt-12 text-[clamp(1.4rem,2.2vw,2.3rem)] font-medium leading-[1.15] tracking-[-0.035em] md:mt-16 rtl:leading-[1.6]">
+            <p className="mt-12 text-[clamp(1.4rem,2.2vw,2.3rem)] font-medium leading-[1.2] tracking-[-0.01em] md:mt-16 rtl:leading-[1.6]">
               {t.about.lead}
             </p>
           </Reveal>
@@ -112,7 +112,7 @@ export default function About() {
                   <dt className="mono-label text-white/50">
                     <span dir="ltr">{pad(gi + 1)}</span> / {group.category}
                   </dt>
-                  <dd className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[clamp(2rem,3.8vw,3.8rem)] font-[750] leading-[1.02] tracking-[-0.05em]">
+                  <dd className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[clamp(2rem,3.8vw,3.8rem)] font-[750] leading-[1.05] tracking-[-0.02em]">
                     {group.items.map((tool, ti) => (
                       <span key={tool} className="inline-flex items-baseline gap-3">
                         <span className="transition-colors duration-300 hover:text-acid">{tool}</span>

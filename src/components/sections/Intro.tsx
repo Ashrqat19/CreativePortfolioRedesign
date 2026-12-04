@@ -35,7 +35,7 @@ export default function Intro() {
           lines={t.intro.headline}
           accentFrom={2}
           accentClass="text-electric"
-          className="mt-10 text-[clamp(2.6rem,8.6vw,10rem)] font-[800] uppercase leading-[0.86] tracking-[-0.06em] md:mt-14 rtl:font-bold rtl:leading-[1.2]"
+          className="mt-10 text-[clamp(2.6rem,8.6vw,10rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] md:mt-14 rtl:font-bold rtl:leading-[1.2]"
         />
 
         <div className="mt-14 grid gap-10 md:mt-24 md:grid-cols-12 md:gap-6">
@@ -49,7 +49,7 @@ export default function Intro() {
           </Reveal>
           <div className="md:col-span-8 lg:col-span-7 lg:col-start-6">
             <Reveal>
-              <p className="text-[clamp(1.4rem,2.4vw,2.5rem)] font-medium leading-[1.14] tracking-[-0.035em] rtl:leading-[1.55]">
+              <p className="text-[clamp(1.4rem,2.4vw,2.5rem)] font-medium leading-[1.18] tracking-[-0.01em] rtl:leading-[1.55]">
                 {t.intro.lead}
               </p>
             </Reveal>
@@ -84,7 +84,7 @@ export default function Intro() {
                 <IntroGlyph kind={i as 0 | 1 | 2} />
               </div>
               <div>
-                <h3 className="text-[clamp(2.6rem,4.8vw,5rem)] font-[800] uppercase leading-[0.84] tracking-[-0.055em] rtl:font-bold rtl:leading-[1.3]">
+                <h3 className="text-[clamp(2.6rem,4.8vw,5rem)] font-[800] uppercase leading-[0.86] tracking-[-0.02em] rtl:font-bold rtl:leading-[1.3]">
                   {card.title}
                 </h3>
                 <p className="mt-4 max-w-[32ch] text-[15px] leading-[1.55] opacity-70 rtl:leading-[1.8]">{card.text}</p>

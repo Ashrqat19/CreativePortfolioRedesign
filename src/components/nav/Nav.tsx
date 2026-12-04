@@ -63,7 +63,7 @@ export default function Nav() {
               scrollToTarget(0)
             }}
             className={cn(
-              'group pointer-events-auto rounded-full text-[15px] font-semibold tracking-[-0.02em] transition-[padding,background-color,box-shadow] duration-500',
+              'group pointer-events-auto rounded-full text-[15px] font-semibold tracking-normal transition-[padding,background-color,box-shadow] duration-500',
               pill,
             )}
           >

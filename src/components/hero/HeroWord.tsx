@@ -23,7 +23,7 @@ export default function HeroWord({
     <span
       aria-hidden="true"
       data-layer={layer}
-      className="block w-max whitespace-nowrap font-[800] uppercase leading-[0.8] tracking-[-0.065em] rtl:font-bold rtl:leading-[1.22]"
+      className="block w-max whitespace-nowrap font-[800] uppercase leading-[0.8] tracking-[-0.03em] rtl:font-bold rtl:leading-[1.22]"
       style={{ fontSize: layer === 'measure' ? undefined : 'var(--hero-size, 18vw)' }}
     >
       {lines.map((line, lineIndex) => (

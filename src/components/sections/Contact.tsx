@@ -49,15 +49,15 @@ export default function Contact() {
           lines={t.contact.headline}
           accentFrom={1}
           accentClass="text-acid"
-          className="mt-10 text-[clamp(2.9rem,10.6vw,12.5rem)] font-[800] uppercase leading-[0.84] tracking-[-0.065em] md:mt-14 rtl:font-bold rtl:leading-[1.25]"
+          className="mt-10 text-[clamp(2.9rem,10.6vw,12.5rem)] font-[800] uppercase leading-[0.86] tracking-[-0.025em] md:mt-14 rtl:font-bold rtl:leading-[1.25]"
         />
 
         <div className="mt-14 grid gap-12 md:mt-20 md:grid-cols-12 md:items-end">
           <Reveal className="md:col-span-6 lg:col-span-5">
-            <p className="text-[clamp(1.25rem,1.9vw,1.8rem)] font-medium leading-[1.25] tracking-[-0.025em] rtl:leading-[1.7]">
+            <p className="text-[clamp(1.25rem,1.9vw,1.8rem)] font-medium leading-[1.3] tracking-[-0.01em] rtl:leading-[1.7]">
               {t.contact.statement[0]}
             </p>
-            <p className="mt-4 text-[clamp(1.25rem,1.9vw,1.8rem)] leading-[1.25] tracking-[-0.025em] text-white/70 rtl:leading-[1.7]">
+            <p className="mt-4 text-[clamp(1.25rem,1.9vw,1.8rem)] leading-[1.3] tracking-[-0.01em] text-white/70 rtl:leading-[1.7]">
               {t.contact.statement[1]}
             </p>
           </Reveal>
@@ -77,7 +77,7 @@ export default function Contact() {
               <a
                 href={mailto()}
                 dir="ltr"
-                className="break-all text-[clamp(1.45rem,3.4vw,3.4rem)] font-semibold leading-none tracking-[-0.04em] underline decoration-white/30 decoration-1 underline-offset-[0.2em] transition-colors duration-300 hover:text-acid hover:decoration-acid"
+                className="break-all text-[clamp(1.45rem,3.4vw,3.4rem)] font-semibold leading-none tracking-[-0.015em] underline decoration-white/30 decoration-1 underline-offset-[0.2em] transition-colors duration-300 hover:text-acid hover:decoration-acid"
               >
                 {EMAIL}
               </a>
@@ -99,7 +99,7 @@ export default function Contact() {
                     href={social.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="group flex min-h-14 items-center justify-between text-[18px] font-medium tracking-[-0.02em]"
+                    className="group flex min-h-14 items-center justify-between text-[18px] font-medium tracking-normal"
                   >
                     <RollText>{social.label}</RollText>
                     <ArrowSwap direction="up-right" />

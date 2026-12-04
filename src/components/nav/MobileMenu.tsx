@@ -53,7 +53,7 @@ export default function MobileMenu({
         >
           <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.08]" />
           <div className="relative flex items-center justify-between px-4 pt-4">
-            <span dir="ltr" className="px-1 py-2.5 text-[15px] font-semibold tracking-[-0.02em]">
+            <span dir="ltr" className="px-1 py-2.5 text-[15px] font-semibold tracking-normal">
               ASHRQAT MAHER®
             </span>
             <button
@@ -80,7 +80,7 @@ export default function MobileMenu({
                       e.preventDefault()
                       onNavigate(key)
                     }}
-                    className="flex items-baseline justify-between py-3 text-[clamp(3rem,15vw,6.5rem)] font-[800] uppercase leading-[0.95] tracking-[-0.05em] rtl:font-bold rtl:leading-[1.35]"
+                    className="flex items-baseline justify-between py-3 text-[clamp(3rem,15vw,6.5rem)] font-[800] uppercase leading-[0.95] tracking-[-0.02em] rtl:font-bold rtl:leading-[1.35]"
                     initial={{ y: '105%' }}
                     animate={{ y: '0%' }}
                     exit={{ y: '105%' }}
@@ -105,7 +105,7 @@ export default function MobileMenu({
               <div className="flex flex-wrap items-end justify-between gap-6">
                 <div>
                   <p className="mono-label text-white/55">{t.contact.email}</p>
-                  <a href={mailto()} className="mt-1.5 block text-lg font-semibold tracking-[-0.02em]">
+                  <a href={mailto()} className="mt-1.5 block text-lg font-semibold tracking-normal">
                     {EMAIL}
                   </a>
                 </div>
