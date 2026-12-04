@@ -15,6 +15,7 @@ export default function LineReveal({
   accentClass,
   delay = 0,
   stagger = 0.09,
+  disableInView = false,
 }: {
   lines: string[]
   as?: Tag
@@ -25,9 +26,11 @@ export default function LineReveal({
   accentClass?: string
   delay?: number
   stagger?: number
+  disableInView?: boolean
 }) {
   const reduced = useReducedMotion()
   const Component = as
+  const skipReveal = reduced || disableInView
   return (
     <Component id={id} className={className}>
       {lines.map((line, i) => (
@@ -38,7 +41,7 @@ export default function LineReveal({
               lineClassName,
               accentFrom !== undefined && i >= accentFrom && accentClass,
             )}
-            initial={reduced ? false : { y: '108%', rotate: 2.5 }}
+            initial={skipReveal ? false : { y: '108%', rotate: 2.5 }}
             whileInView={{ y: '0%', rotate: 0 }}
             viewport={{ once: true, margin: '0px 0px -10% 0px' }}
             transition={{ duration: 1.15, ease: EASE_EXPO, delay: delay + i * stagger }}
