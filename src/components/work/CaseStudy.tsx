@@ -14,6 +14,7 @@ import Magnetic from '@/components/ui/Magnetic'
 import PlaceholderTag from '@/components/ui/PlaceholderTag'
 import ProjectVisual from './ProjectVisual'
 import { PROJECT_LAYOUT } from './projectLayout'
+import MedarCaseStudy from './MedarCaseStudy'
 
 function CaseStudyPanel({
   id,
@@ -105,7 +106,11 @@ function CaseStudyPanel({
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: EASE_EXPO, delay: 0.35 }}
         >
-          <header className="mx-auto max-w-[1680px] px-5 pt-10 md:px-10 md:pt-16">
+          {id === 'medar' ? (
+            <MedarCaseStudy onClose={onClose} onNavigate={onNavigate} />
+          ) : (
+            <>
+              <header className="mx-auto max-w-[1680px] px-5 pt-10 md:px-10 md:pt-16">
             <p className="mono-label text-ink/50">{project.category}</p>
             <h2
               id="case-title"
@@ -206,6 +211,8 @@ function CaseStudyPanel({
               </span>
             </span>
           </button>
+            </>
+          )}
         </motion.article>
       </motion.div>
     </motion.div>
