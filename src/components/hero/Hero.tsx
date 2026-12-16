@@ -150,7 +150,7 @@ export default function Hero() {
   }
 
   return (
-    <section id="top" ref={wrapperRef} data-theme="light" aria-labelledby="hero-title" className="relative h-[220svh] bg-ink">
+    <section id="top" ref={wrapperRef} data-theme="dark" aria-labelledby="hero-title" className="relative h-[220svh] bg-ink">
       <div className="sticky top-0 h-[100svh] overflow-hidden">
         <div
           ref={stageRef}
@@ -251,7 +251,7 @@ export default function Hero() {
                 </Cta>
               </Magnetic>
               <Magnetic className="w-full md:w-auto">
-                <Cta href="#contact" onClick={goTo('#contact')} variant="outline-dark" size="hero" arrow={false} className="w-full md:w-auto">
+                <Cta href="#contact" onClick={goTo('#contact')} variant="outline-light" size="hero" arrow={false} className="w-full md:w-auto">
                   {t.hero.ctaSecondary}
                 </Cta>
               </Magnetic>

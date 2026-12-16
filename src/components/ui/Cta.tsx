@@ -7,13 +7,13 @@ type Variant = 'light' | 'outline-light' | 'dark' | 'outline-dark' | 'acid'
 type Size = 'md' | 'hero' | 'lg' | 'xl'
 
 const VARIANTS: Record<Variant, { base: string; fill: string; hover: string }> = {
-  light: { base: 'bg-white text-electric', fill: 'bg-ink', hover: 'group-hover:text-white' },
+  light: { base: 'bg-lime text-ink', fill: 'bg-ink', hover: 'group-hover:text-white' },
   'outline-light': {
-    base: 'border border-white/75 text-white',
-    fill: 'bg-white',
-    hover: 'group-hover:text-electric',
+    base: 'border border-lime/70 text-lime',
+    fill: 'bg-lime',
+    hover: 'group-hover:text-ink',
   },
-  dark: { base: 'bg-ink text-white', fill: 'bg-electric', hover: 'group-hover:text-white' },
+  dark: { base: 'bg-lime text-ink', fill: 'bg-electric', hover: 'group-hover:text-white' },
   'outline-dark': { base: 'border border-ink/25 text-ink', fill: 'bg-ink', hover: 'group-hover:text-white' },
   acid: { base: 'bg-acid text-ink', fill: 'bg-white', hover: 'group-hover:text-ink' },
 }

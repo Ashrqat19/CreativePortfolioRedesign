@@ -48,7 +48,7 @@ export default function Contact() {
           id="contact-title"
           lines={t.contact.headline}
           accentFrom={1}
-          accentClass="text-white/55"
+          accentClass="text-lime"
           className="mt-10 text-[clamp(2.9rem,10.6vw,12.5rem)] font-[800] uppercase leading-[0.86] tracking-[-0.025em] md:mt-14 rtl:font-bold rtl:leading-[1.25]"
         />
 
