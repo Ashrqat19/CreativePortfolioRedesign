@@ -83,13 +83,13 @@ export default function Archive() {
                   {pad(i + 1)}
                 </span>
                 <span className="min-w-0">
-                  <span className="block truncate text-[clamp(1.15rem,2.3vw,2.3rem)] font-semibold tracking-[-0.01em] transition-[translate,color] duration-500 ease-expo group-hover:translate-x-2 group-hover:text-electric rtl:group-hover:-translate-x-2">
+                  <span className="block truncate text-[clamp(1.15rem,2.3vw,2.3rem)] font-semibold tracking-[0.03em] transition-[translate,color] duration-500 ease-expo group-hover:translate-x-2 group-hover:text-vivid rtl:group-hover:-translate-x-2">
                     {copy.name}
                   </span>
                   <span className="mono-label mt-1 block text-ink/50 md:hidden">{copy.discipline}</span>
                 </span>
                 <span className="mono-label hidden text-ink/55 md:block">{copy.discipline}</span>
-                <span className="grid size-10 place-items-center rounded-full border border-ink/15 transition-colors duration-300 group-hover:border-electric group-hover:bg-electric group-hover:text-white md:size-12">
+                <span className="grid size-10 place-items-center rounded-full border border-ink/15 transition-colors duration-300 group-hover:border-vivid group-hover:bg-vivid group-hover:text-white md:size-12">
                   <ArrowSwap direction="up-right" />
                 </span>
               </a>
