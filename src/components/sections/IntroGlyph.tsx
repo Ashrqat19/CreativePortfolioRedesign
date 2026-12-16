@@ -33,8 +33,8 @@ export default function IntroGlyph({ kind }: { kind: 0 | 1 | 2 }) {
         <path d="M40 178C78 40 162 40 202 118" stroke="currentColor" strokeWidth="3" />
         <g className="transition-transform duration-700 ease-expo group-hover:-translate-y-3">
           <path d="M40 178 80 52M202 118 162 52" stroke="currentColor" strokeOpacity="0.55" />
-          <circle cx="80" cy="52" r="7" fill="#d2ff5c" />
-          <circle cx="162" cy="52" r="7" fill="#d2ff5c" />
+          <circle cx="80" cy="52" r="7" fill="#B5F20E" />
+          <circle cx="162" cy="52" r="7" fill="#B5F20E" />
         </g>
         <rect x="32" y="170" width="16" height="16" rx="3" fill="#254f29" stroke="currentColor" strokeWidth="2" />
         <rect x="194" y="110" width="16" height="16" rx="3" fill="#254f29" stroke="currentColor" strokeWidth="2" />
@@ -46,7 +46,7 @@ export default function IntroGlyph({ kind }: { kind: 0 | 1 | 2 }) {
     <svg viewBox="0 0 240 240" fill="none" aria-hidden="true" className="h-full w-full">
       <path d="M120 20v200" stroke="currentColor" strokeOpacity="0.14" strokeDasharray="2 5" />
       <rect x="40" y="56" width="120" height="34" rx="17" fill="currentColor" className="transition-transform duration-700 ease-expo group-hover:translate-x-[20px]" />
-      <rect x="80" y="103" width="120" height="34" rx="17" fill="#d2ff5c" className="transition-transform duration-700 ease-expo group-hover:-translate-x-[20px]" />
+      <rect x="80" y="103" width="120" height="34" rx="17" fill="#B5F20E" className="transition-transform duration-700 ease-expo group-hover:-translate-x-[20px]" />
       <rect
         x="56"
         y="150"
