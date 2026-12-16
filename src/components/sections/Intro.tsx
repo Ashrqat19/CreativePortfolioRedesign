@@ -34,7 +34,7 @@ export default function Intro() {
           id="intro-title"
           lines={t.intro.headline}
           accentFrom={2}
-          accentClass="text-lime"
+          accentClass="text-vivid"
           className="mt-[56px] mr-0 mb-0 ml-0 text-[clamp(2.6rem,8.6vw,10rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.2]"
         />
 
