@@ -11,12 +11,27 @@ import LineReveal from '@/components/ui/LineReveal'
 import PlaceholderTag from '@/components/ui/PlaceholderTag'
 import Reveal from '@/components/ui/Reveal'
 import SectionLabel from '@/components/ui/SectionLabel'
-import ProjectVisual from './ProjectVisual'
+import dashboardRetail from '@/assets/medar/dashboard-retail.webp'
+import inventoryItems from '@/assets/medar/inventory-items.webp'
+
+/** Real product screens. Add more entries here as screenshots arrive; any code
+ *  without an entry keeps its placeholder frame. */
+const MEDAR_SCREENS: Record<string, { src: string; alt: string }> = {
+  A: {
+    src: dashboardRetail,
+    alt: 'MEDAR retail dashboard showing today sales, branch stock value, stock alerts, sales performance by department and the latest POS invoices',
+  },
+  C: {
+    src: inventoryItems,
+    alt: 'MEDAR items and inventory table with SKU, brand, category, branch, purchase and sale price, stock on hand and item status',
+  },
+}
 
 interface ZoomTarget {
   title: string
   subtitle: string
   placeholder: string
+  image?: string
   accent?: string
   elements?: string[]
 }
@@ -79,8 +94,16 @@ function Lightbox({ target, closeLabel, onClose }: { target: ZoomTarget | null; 
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(17,17,17,0.08)_1px,transparent_1px)] [background-size:20px_20px]"
                 />
-                <PlaceholderTag className="relative">{target.placeholder}</PlaceholderTag>
-                {target.elements && target.elements.length > 0 && (
+                {target.image ? (
+                  <img
+                    src={target.image}
+                    alt={target.title}
+                    className="absolute inset-0 h-full w-full object-contain"
+                  />
+                ) : (
+                  <PlaceholderTag className="relative">{target.placeholder}</PlaceholderTag>
+                )}
+                {!target.image && target.elements && target.elements.length > 0 && (
                   <ul className="relative mt-6 flex flex-wrap justify-center gap-2">
                     {target.elements.map((el) => (
                       <li key={el} className="mono-label rounded-full bg-paper px-3.5 py-2 text-ink/75 ring-1 ring-ink/10">
@@ -383,10 +406,12 @@ function DesignSystemShowcase({
 
 function ScreenPlaceholderFrame({
   category,
+  image,
   zoomLabel,
   onZoom,
 }: {
   category: MedarScreenCategory
+  image?: { src: string; alt: string }
   zoomLabel: string
   onZoom: () => void
 }) {
@@ -394,14 +419,31 @@ function ScreenPlaceholderFrame({
     <button
       type="button"
       onClick={onZoom}
-      className="group relative flex aspect-[16/10] w-full flex-col items-center justify-center overflow-hidden rounded-[24px] border border-dashed border-ink/25 bg-white p-6 text-center transition-[border-color,transform] duration-500 ease-expo hover:border-electric md:rounded-[30px]"
+      className={cn(
+        'group relative flex aspect-[16/10] w-full flex-col items-center justify-center overflow-hidden rounded-[24px] bg-white p-6 text-center transition-[border-color,transform] duration-500 ease-expo md:rounded-[30px]',
+        image ? 'border border-ink/10' : 'border border-dashed border-ink/25 hover:border-electric',
+      )}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(17,17,17,0.08)_1px,transparent_1px)] [background-size:20px_20px] transition-transform duration-700 ease-expo group-hover:scale-[1.03]"
-      />
-      <PlaceholderTag className="relative">{category.placeholderLabel}</PlaceholderTag>
-      <span className="mono-label relative mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-white transition-colors duration-300 group-hover:bg-electric">
+      {image ? (
+        <img
+          src={image.src}
+          alt={image.alt}
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-expo group-hover:scale-[1.03]"
+        />
+      ) : (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(17,17,17,0.08)_1px,transparent_1px)] [background-size:20px_20px] transition-transform duration-700 ease-expo group-hover:scale-[1.03]"
+        />
+      )}
+      {!image && <PlaceholderTag className="relative">{category.placeholderLabel}</PlaceholderTag>}
+      <span
+        className={cn(
+          'mono-label relative mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-white transition-colors duration-300 group-hover:bg-electric',
+          image && 'absolute bottom-4 end-4 mt-0 bg-ink/85 backdrop-blur-sm',
+        )}
+      >
         {zoomLabel}
         <Arrow direction="up-right" />
       </span>
@@ -475,10 +517,11 @@ export default function MedarCaseStudy({
         {/* Hero visual composition */}
         <div className="mt-12 md:mt-16">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] sm:aspect-[16/9] md:rounded-[36px]">
-            <ProjectVisual id="medar" sectors={c.ecosystem.sectors.map((s) => s.name.replace(' ERP', ''))} />
-            <PlaceholderTag tone="light" className="absolute start-4 top-4 md:start-6 md:top-6">
-              {c.cover.heroPlaceholder}
-            </PlaceholderTag>
+            <img
+              src={MEDAR_SCREENS.A.src}
+              alt={MEDAR_SCREENS.A.alt}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
           </div>
         </div>
       </header>
@@ -740,6 +783,7 @@ export default function MedarCaseStudy({
                   title: `${cat.code}. ${cat.title}`,
                   subtitle: c.screens.label,
                   placeholder: cat.placeholderLabel,
+                  image: MEDAR_SCREENS[cat.code]?.src,
                   elements: cat.elements,
                 })
 
@@ -766,7 +810,12 @@ export default function MedarCaseStudy({
                         </div>
                       </div>
                     </div>
-                    <ScreenPlaceholderFrame category={cat} zoomLabel={c.screens.zoomLabel} onZoom={openZoom} />
+                    <ScreenPlaceholderFrame
+                      category={cat}
+                      image={MEDAR_SCREENS[cat.code]}
+                      zoomLabel={c.screens.zoomLabel}
+                      onZoom={openZoom}
+                    />
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="mono-label me-2 text-ink/45">{c.screens.elementsLabel}:</span>
                       {cat.elements.map((el) => (
@@ -808,7 +857,12 @@ export default function MedarCaseStudy({
                     </ul>
                   </div>
                   <div className={cn('lg:col-span-7', !textFirst && 'lg:order-1')}>
-                    <ScreenPlaceholderFrame category={cat} zoomLabel={c.screens.zoomLabel} onZoom={openZoom} />
+                    <ScreenPlaceholderFrame
+                      category={cat}
+                      image={MEDAR_SCREENS[cat.code]}
+                      zoomLabel={c.screens.zoomLabel}
+                      onZoom={openZoom}
+                    />
                   </div>
                 </Reveal>
               )
