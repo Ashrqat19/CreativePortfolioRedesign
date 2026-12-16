@@ -11,8 +11,8 @@ import LineReveal from '@/components/ui/LineReveal'
 import PlaceholderTag from '@/components/ui/PlaceholderTag'
 import Reveal from '@/components/ui/Reveal'
 import SectionLabel from '@/components/ui/SectionLabel'
-import dashboardRetail from '@/assets/medar/dashboard-retail.webp'
-import inventoryItems from '@/assets/medar/inventory-items.webp'
+import dashboardRetail from '@/assets/medar/dashboard-retail.avif'
+import inventoryItems from '@/assets/medar/inventory-items.avif'
 
 /** Real product screens. Add more entries here as screenshots arrive; any code
  *  without an entry keeps its placeholder frame. */
