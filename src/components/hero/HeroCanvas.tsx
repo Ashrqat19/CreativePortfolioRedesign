@@ -20,7 +20,7 @@ function Studio({ compact }: { compact: boolean }) {
         <circleGeometry args={[30, 48]} />
         <meshBasicMaterial color="#06060f" side={THREE.DoubleSide} toneMapped={false} />
       </mesh>
-      <Lightformer form="rect" color="#254f29" intensity={1.6} position={[0, 0, -12]} scale={[30, 14, 1]} />
+      <Lightformer form="rect" color="#3A1D8F" intensity={1.6} position={[0, 0, -12]} scale={[30, 14, 1]} />
       <Lightformer form="rect" intensity={3.2} position={[0, 9, 2]} scale={[16, 8, 1]} />
       <Lightformer form="rect" intensity={1.7} position={[0, 4, 12]} scale={[18, 5, 1]} />
       <Lightformer form="rect" intensity={1.1} position={[0, 0, 14]} scale={[24, 3, 1]} />

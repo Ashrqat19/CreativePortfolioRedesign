@@ -4,12 +4,13 @@
    Design tokens — Ashrqat Maher® identity
    ------------------------------------------------------------------ */
 @theme {
-  --color-electric: #254f29;
+  --color-electric: #1E0B45;
+  --color-card: #B3F401;
   --color-deep: #1b3b1f;
   --color-paper: #f8f5f0;
   --color-ink: #111111;
   --color-chrome: #c8cdd5;
-  --color-acid: #88BB00;
+  --color-acid: #3A1D8F;
   --color-mist: #e3fba5;
 
   /* Latin glyphs use Inter Tight; Arabic glyphs fall back to IBM Plex Sans Arabic. */

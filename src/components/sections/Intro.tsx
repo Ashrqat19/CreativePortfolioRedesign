@@ -6,7 +6,7 @@ import SectionLabel from '@/components/ui/SectionLabel'
 import Monogram from '@/components/ui/Monogram'
 import IntroGlyph from './IntroGlyph'
 
-const CARD_SURFACES = ['bg-white text-ink ring-1 ring-ink/10', 'bg-electric text-white', 'bg-ink text-white']
+const CARD_SURFACES = ['bg-white text-ink ring-1 ring-ink/10', 'bg-card text-ink', 'bg-ink text-white']
 
 export default function Intro() {
   const { t } = useLang()

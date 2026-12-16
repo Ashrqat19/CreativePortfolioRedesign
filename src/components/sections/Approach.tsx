@@ -126,7 +126,7 @@ export default function Approach() {
                   className={cn(
                     'flex min-h-[300px] flex-col justify-between rounded-[24px] border p-6 transition-[background-color,border-color,color] duration-700 ease-expo md:p-8 lg:h-[min(46vh,500px)] lg:min-h-0',
                     isCurrent
-                      ? 'border-electric bg-electric text-white'
+                      ? 'border-card bg-card text-ink'
                       : isReached
                         ? 'border-ink/10 bg-white text-ink'
                         : 'border-ink/15 bg-transparent text-ink/40',

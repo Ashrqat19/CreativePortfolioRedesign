@@ -30,8 +30,8 @@ function MedarVisual({ sectors }: { sectors: string[] }) {
       <svg viewBox="0 0 800 660" preserveAspectRatio="xMidYMid meet" className="absolute inset-0 h-full w-full">
         <defs>
           <radialGradient id={glow}>
-            <stop offset="0" stopColor="#254f29" stopOpacity="0.22" />
-            <stop offset="1" stopColor="#254f29" stopOpacity="0" />
+            <stop offset="0" stopColor="#1E0B45" stopOpacity="0.22" />
+            <stop offset="1" stopColor="#1E0B45" stopOpacity="0" />
           </radialGradient>
         </defs>
         <circle cx={cx} cy={cy} r="210" fill={`url(#${glow})`} />
@@ -46,7 +46,7 @@ function MedarVisual({ sectors }: { sectors: string[] }) {
               y1={cy}
               x2={n.x}
               y2={n.y}
-              stroke="#254f29"
+              stroke="#1E0B45"
               strokeWidth="3"
               strokeLinecap="round"
               strokeDasharray="14 420"
@@ -55,18 +55,18 @@ function MedarVisual({ sectors }: { sectors: string[] }) {
             />
           </g>
         ))}
-        <circle cx={cx} cy={cy} r="106" fill="none" stroke="#254f29" strokeOpacity="0.3" />
-        <circle cx={cx} cy={cy} r="86" fill="#254f29" />
+        <circle cx={cx} cy={cy} r="106" fill="none" stroke="#1E0B45" strokeOpacity="0.3" />
+        <circle cx={cx} cy={cy} r="86" fill="#1E0B45" />
         <text x={cx} y={cy + 4} textAnchor="middle" fill="#fff" fontFamily={SANS} fontWeight="800" fontSize="30" letterSpacing="-1">
           MEDAR
         </text>
-        <text x={cx} y={cy + 30} textAnchor="middle" fill="#88BB00" fontFamily={MONO} fontSize="12" letterSpacing="3">
+        <text x={cx} y={cy + 30} textAnchor="middle" fill="#3A1D8F" fontFamily={MONO} fontSize="12" letterSpacing="3">
           ERP
         </text>
         {nodes.map((n, i) => (
           <g key={`node-${n.label}`} transform={`translate(${n.x} ${n.y})`}>
             <rect x="-78" y="-25" width="156" height="50" rx="25" fill="#fff" stroke="#111" strokeOpacity="0.12" />
-            <circle cx="-52" cy="0" r="6" fill={i % 2 ? '#88BB00' : '#254f29'} stroke="#111" strokeOpacity="0.2" />
+            <circle cx="-52" cy="0" r="6" fill={i % 2 ? '#3A1D8F' : '#1E0B45'} stroke="#111" strokeOpacity="0.2" />
             <text x="10" y="5" textAnchor="middle" fill="#111" fontFamily={MONO} fontSize="13" letterSpacing="1.4">
               {n.label.toUpperCase()}
             </text>
@@ -94,9 +94,9 @@ function KarzounVisual() {
         {/* App window */}
         <rect x="40" y="70" width="520" height="400" rx="18" fill="#15151e" stroke="#fff" strokeOpacity="0.09" />
         <path d="M58 70h62v400H58a18 18 0 0 1-18-18V88a18 18 0 0 1 18-18Z" fill="#111118" />
-        <rect x="66" y="96" width="28" height="28" rx="8" fill="#254f29" />
+        <rect x="66" y="96" width="28" height="28" rx="8" fill="#1E0B45" />
         {[0, 1, 2, 3, 4].map((i) => (
-          <rect key={i} x="68" y={150 + i * 44} width="24" height="24" rx="7" fill={i === 1 ? '#88BB00' : '#ffffff'} fillOpacity={i === 1 ? 1 : 0.1} />
+          <rect key={i} x="68" y={150 + i * 44} width="24" height="24" rx="7" fill={i === 1 ? '#3A1D8F' : '#ffffff'} fillOpacity={i === 1 ? 1 : 0.1} />
         ))}
         <rect x="150" y="96" width="190" height="24" rx="12" fill="#fff" fillOpacity="0.06" />
         <circle cx="530" cy="108" r="12" fill="#c8cdd5" />
@@ -109,7 +109,7 @@ function KarzounVisual() {
         ))}
         <path d="M166 314C200 300 214 262 248 270s50 30 82 6 46-56 76-58v96H166Z" fill={`url(#${area})`} />
         <path d="M166 314C200 300 214 262 248 270s50 30 82 6 46-56 76-58" fill="none" stroke="#6d5cff" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="406" cy="218" r="6" fill="#88BB00" />
+        <circle cx="406" cy="218" r="6" fill="#3A1D8F" />
         {/* Side cards */}
         {[0, 1].map((i) => (
           <g key={i} transform={`translate(436 ${190 + i * 80})`}>
@@ -120,7 +120,7 @@ function KarzounVisual() {
               cy="35"
               r="14"
               fill="none"
-              stroke={i ? '#88BB00' : '#6d5cff'}
+              stroke={i ? '#3A1D8F' : '#6d5cff'}
               strokeWidth="5"
               strokeDasharray={i ? '48 88' : '64 88'}
               strokeLinecap="round"
@@ -136,17 +136,17 @@ function KarzounVisual() {
             <circle cx="8" cy="8" r="7" fill="#fff" fillOpacity="0.16" />
             <rect x="24" y="4" width={110 - i * 12} height="8" rx="4" fill="#fff" fillOpacity="0.3" />
             <rect x="170" y="4" width="70" height="8" rx="4" fill="#fff" fillOpacity="0.12" />
-            <rect x="300" y="1" width="46" height="14" rx="7" fill={i % 2 ? '#88BB00' : '#4f3cff'} fillOpacity={i % 2 ? 0.85 : 0.6} />
+            <rect x="300" y="1" width="46" height="14" rx="7" fill={i % 2 ? '#3A1D8F' : '#4f3cff'} fillOpacity={i % 2 ? 0.85 : 0.6} />
           </g>
         ))}
         {/* Component library panel */}
         <g transform="rotate(-5 445 480)">
           <rect x="330" y="404" width="236" height="152" rx="16" fill="#fff" />
           <rect x="350" y="424" width="84" height="10" rx="5" fill="#111" />
-          {['#254f29', '#111111', '#c8cdd5', '#88BB00'].map((color, i) => (
+          {['#1E0B45', '#111111', '#c8cdd5', '#3A1D8F'].map((color, i) => (
             <circle key={color} cx={362 + i * 30} cy="462" r="11" fill={color} stroke="#111" strokeOpacity="0.12" />
           ))}
-          <rect x="484" y="450" width="46" height="24" rx="12" fill="#254f29" />
+          <rect x="484" y="450" width="46" height="24" rx="12" fill="#1E0B45" />
           <circle cx="518" cy="462" r="9" fill="#fff" />
           <rect x="350" y="498" width="78" height="26" rx="13" fill="#111" />
           <rect x="438" y="498" width="78" height="26" rx="13" fill="none" stroke="#111" strokeOpacity="0.3" />
@@ -186,9 +186,9 @@ function NotoVisual() {
         <rect x="58" y="214" width="160" height="22" rx="4" fill="#111" />
         <rect x="58" y="248" width="170" height="7" rx="3.5" fill="#111" fillOpacity="0.25" />
         <rect x="58" y="262" width="130" height="7" rx="3.5" fill="#111" fillOpacity="0.25" />
-        <rect x="58" y="284" width="78" height="24" rx="12" fill="#254f29" />
-        <rect x="282" y="182" width="162" height="130" rx="10" fill="#254f29" />
-        <circle cx="330" cy="262" r="34" fill="#88BB00" />
+        <rect x="58" y="284" width="78" height="24" rx="12" fill="#1E0B45" />
+        <rect x="282" y="182" width="162" height="130" rx="10" fill="#1E0B45" />
+        <circle cx="330" cy="262" r="34" fill="#3A1D8F" />
         <path d="M372 226a40 40 0 0 1 56 56" fill="none" stroke="#fff" strokeWidth="14" strokeLinecap="round" />
         {[0, 1, 2].map((i) => (
           <rect key={i} x={58 + i * 132} y="330" width="120" height="44" rx="8" fill="#111" fillOpacity="0.06" />
@@ -213,16 +213,16 @@ function NotoVisual() {
         <rect x="456" y="254" width="44" height="7" rx="3.5" fill="#111" />
         <rect x="503" y="276" width="34" height="9" rx="4.5" fill="#111" />
         <rect x="417" y="278" width="20" height="5" rx="2.5" fill="#111" fillOpacity="0.3" />
-        <rect x="417" y="300" width="120" height="86" rx="10" fill="#88BB00" />
-        <circle cx="508" cy="343" r="24" fill="#254f29" />
+        <rect x="417" y="300" width="120" height="86" rx="10" fill="#3A1D8F" />
+        <circle cx="508" cy="343" r="24" fill="#1E0B45" />
         <rect x="447" y="402" width="90" height="16" rx="4" fill="#111" />
         <rect x="467" y="424" width="70" height="16" rx="4" fill="#111" />
         <rect x="447" y="450" width="90" height="6" rx="3" fill="#111" fillOpacity="0.25" />
         <rect x="467" y="462" width="70" height="6" rx="3" fill="#111" fillOpacity="0.25" />
-        <rect x="481" y="482" width="56" height="20" rx="10" fill="#254f29" />
+        <rect x="481" y="482" width="56" height="20" rx="10" fill="#1E0B45" />
         <rect x="417" y="516" width="120" height="26" rx="8" fill="#111" fillOpacity="0.06" />
         <g transform="translate(300 560)">
-          <rect width="86" height="28" rx="14" fill="#254f29" />
+          <rect width="86" height="28" rx="14" fill="#1E0B45" />
           <text x="43" y="18.5" textAnchor="middle" fill="#fff" fontFamily={MONO} fontSize="11" letterSpacing="1.5">
             ← RTL
           </text>
@@ -260,22 +260,22 @@ function VltVisual() {
         {/* Stationery */}
         <g transform="rotate(7 560 450)" filter={`url(#${shadow})`}>
           <rect x="410" y="360" width="300" height="172" rx="12" fill="#111" />
-          <circle cx="660" cy="410" r="22" fill="#88BB00" />
+          <circle cx="660" cy="410" r="22" fill="#3A1D8F" />
           <rect x="440" y="486" width="120" height="8" rx="4" fill="#fff" fillOpacity="0.35" />
         </g>
         <g transform="rotate(-8 520 300)" filter={`url(#${shadow})`}>
           <rect x="370" y="214" width="300" height="172" rx="12" fill="#fff" />
-          <circle cx="414" cy="258" r="16" fill="#254f29" />
+          <circle cx="414" cy="258" r="16" fill="#1E0B45" />
           <rect x="436" y="242" width="32" height="32" rx="8" fill="#111" />
           <rect x="400" y="332" width="140" height="9" rx="4.5" fill="#111" />
           <rect x="400" y="350" width="96" height="7" rx="3.5" fill="#111" fillOpacity="0.3" />
-          <rect x="600" y="340" width="44" height="18" rx="9" fill="#88BB00" />
+          <rect x="600" y="340" width="44" height="18" rx="9" fill="#3A1D8F" />
         </g>
         {/* Swatches */}
-        {['#ffffff', '#111111', '#c8cdd5', '#88BB00'].map((color, i) => (
+        {['#ffffff', '#111111', '#c8cdd5', '#3A1D8F'].map((color, i) => (
           <rect key={color} x="680" y={70 + i * 66} width="56" height="56" rx="14" fill={color} stroke="#fff" strokeOpacity="0.25" />
         ))}
-        <circle cx="610" cy="120" r="46" fill="#88BB00" />
+        <circle cx="610" cy="120" r="46" fill="#3A1D8F" />
         <text x="610" y="134" textAnchor="middle" fill="#111" fontFamily={SANS} fontWeight="800" fontSize="40">
           ®
         </text>
