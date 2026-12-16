@@ -84,7 +84,7 @@ export default function About() {
             id="about-title"
             lines={t.about.headline}
             accentFrom={1}
-            accentClass="text-acid"
+            accentClass="text-lime"
             disableInView
             className="mt-8 text-[clamp(2.6rem,7vw,8.2rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] md:mt-12 rtl:font-bold rtl:leading-[1.25]"
           />
