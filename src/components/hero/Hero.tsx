@@ -154,19 +154,15 @@ export default function Hero() {
       <div className="sticky top-0 h-[100svh] overflow-hidden">
         <div
           ref={stageRef}
-          className="relative flex h-full w-full origin-[50%_35%] flex-col overflow-hidden bg-acid text-electric will-change-transform"
+          className="relative flex h-full w-full origin-[50%_35%] flex-col overflow-hidden bg-acid text-[#1e2417] will-change-transform"
         >
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(85%_65%_at_50%_45%,rgba(255,255,255,0.5)_0%,rgba(255,255,255,0)_65%),radial-gradient(120%_80%_at_50%_115%,rgba(27,59,31,0.42)_0%,rgba(27,59,31,0)_62%)]"
-          />
           <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
 
           <div className="h-[76px] shrink-0 md:h-[92px]" />
 
           <div
             ref={topRef}
-            className="mono-label relative z-40 grid grid-cols-2 gap-x-4 gap-y-2.5 px-5 text-electric/75 md:grid-cols-12 md:px-8"
+            className="mono-label relative z-40 grid grid-cols-2 gap-x-4 gap-y-2.5 px-5 text-[#1e2417]/70 md:grid-cols-12 md:px-8"
           >
             <p data-hero-fade className="col-span-2 max-w-[30ch] md:col-span-5 md:max-w-none">
               {t.hero.label}
@@ -241,7 +237,7 @@ export default function Hero() {
             </p>
             <p
               data-hero-fade
-              className="max-w-[40ch] text-[14px] leading-[1.5] text-electric/70 md:col-span-4 md:col-start-6 md:text-[15px] max-md:[@media(max-height:720px)]:hidden"
+              className="max-w-[40ch] text-[14px] leading-[1.5] text-[#1e2417]/65 md:col-span-4 md:col-start-6 md:text-[15px] max-md:[@media(max-height:720px)]:hidden"
             >
               {t.hero.statement}
             </p>
