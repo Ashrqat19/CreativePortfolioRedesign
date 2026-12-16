@@ -69,17 +69,17 @@ function Lightbox({ target, closeLabel, onClose }: { target: ZoomTarget | null; 
             animate={{ scale: 1, opacity: 1, y: 0 }}
             exit={{ scale: 0.96, opacity: 0, y: 16 }}
             transition={{ duration: 0.35, ease: EASE_EXPO }}
-            className="w-full max-w-[1240px] overflow-hidden rounded-[24px] bg-paper text-ink shadow-2xl md:rounded-[32px]"
+            className="w-full max-w-[1240px] overflow-hidden rounded-[24px] bg-electric text-white shadow-2xl md:rounded-[32px]"
           >
-            <div className="flex items-center justify-between gap-4 border-b border-ink/10 px-5 py-4 md:px-8">
+            <div className="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-4 md:px-8">
               <div>
-                <p className="mono-label text-ink/50">{target.subtitle}</p>
+                <p className="mono-label text-white/50">{target.subtitle}</p>
                 <h4 className="mt-1 text-xl font-bold tracking-[-0.02em] md:text-2xl">{target.title}</h4>
               </div>
               <button
                 type="button"
                 onClick={onClose}
-                className="mono-label inline-flex min-h-10 items-center gap-2 rounded-full border border-ink/20 px-4 transition-colors hover:bg-ink hover:text-white"
+                className="mono-label inline-flex min-h-10 items-center gap-2 rounded-full border border-white/20 px-4 transition-colors hover:bg-ink hover:text-white"
               >
                 {closeLabel}
               </button>
@@ -87,7 +87,7 @@ function Lightbox({ target, closeLabel, onClose }: { target: ZoomTarget | null; 
 
             <div className="p-5 md:p-8">
               <div
-                className="relative flex aspect-[16/9] w-full flex-col items-center justify-center overflow-hidden rounded-[20px] border border-dashed border-ink/25 bg-white p-8 text-center"
+                className="relative flex aspect-[16/9] w-full flex-col items-center justify-center overflow-hidden rounded-[20px] border border-dashed border-white/25 bg-deep p-8 text-center"
                 style={target.accent ? { borderColor: `${target.accent}45` } : undefined}
               >
                 <div
@@ -106,7 +106,7 @@ function Lightbox({ target, closeLabel, onClose }: { target: ZoomTarget | null; 
                 {!target.image && target.elements && target.elements.length > 0 && (
                   <ul className="relative mt-6 flex flex-wrap justify-center gap-2">
                     {target.elements.map((el) => (
-                      <li key={el} className="mono-label rounded-full bg-paper px-3.5 py-2 text-ink/75 ring-1 ring-ink/10">
+                      <li key={el} className="mono-label rounded-full bg-electric px-3.5 py-2 text-white/75 ring-1 ring-white/10">
                         {el}
                       </li>
                     ))}
@@ -132,9 +132,9 @@ function InteractiveEcosystemDiagram({
   const selected = sectors.find((s) => s.id === selectedId) ?? sectors[0]
 
   return (
-    <div className="grid gap-8 rounded-[28px] border border-ink/10 bg-white p-6 md:p-10 lg:grid-cols-12 lg:items-center">
+    <div className="grid gap-8 rounded-[28px] border border-white/10 bg-deep p-6 md:p-10 lg:grid-cols-12 lg:items-center">
       <div className="lg:col-span-7">
-        <div className="relative mx-auto aspect-[4/3] w-full max-w-[680px] overflow-hidden rounded-[22px] bg-[#f4f5f6] bg-[radial-gradient(rgba(17,17,17,0.1)_1px,transparent_1px)] [background-size:20px_20px] p-4">
+        <div className="relative mx-auto aspect-[4/3] w-full max-w-[680px] overflow-hidden rounded-[22px] bg-deep bg-[radial-gradient(rgba(255,255,255,0.12)_1px,transparent_1px)] [background-size:20px_20px] p-4">
           <svg viewBox="0 0 680 480" className="h-full w-full">
             {sectors.map((sector, i) => {
               const angle = ((-90 + i * 60) * Math.PI) / 180
@@ -214,7 +214,7 @@ function InteractiveEcosystemDiagram({
       </div>
 
       <div className="lg:col-span-5">
-        <p className="mono-label text-ink/45">{hint}</p>
+        <p className="mono-label text-white/45">{hint}</p>
         <div className="mt-5 flex flex-wrap gap-2">
           {sectors.map((sector) => (
             <button
@@ -223,7 +223,7 @@ function InteractiveEcosystemDiagram({
               onClick={() => setSelectedId(sector.id)}
               className={cn(
                 'mono-label rounded-full px-3.5 py-2 transition-colors duration-300',
-                selected.id === sector.id ? 'bg-ink text-white' : 'bg-paper text-ink/70 hover:bg-ink/10',
+                selected.id === sector.id ? 'bg-ink text-white' : 'bg-electric text-white/70 hover:bg-ink/10',
               )}
             >
               {sector.name}
@@ -235,11 +235,11 @@ function InteractiveEcosystemDiagram({
           <p className="mono-label" style={{ color: selected.accent }}>
             {selected.tagline}
           </p>
-          <h3 className="mt-2 text-3xl font-extrabold tracking-[-0.02em] text-ink">{selected.name}</h3>
-          <p className="mt-3 text-[15px] leading-[1.6] text-ink/75">{selected.description}</p>
+          <h3 className="mt-2 text-3xl font-extrabold tracking-[-0.02em] text-white">{selected.name}</h3>
+          <p className="mt-3 text-[15px] leading-[1.6] text-white/75">{selected.description}</p>
           <ul className="mt-5 flex flex-wrap gap-2">
             {selected.focusAreas.map((area) => (
-              <li key={area} className="rounded-full bg-white/85 px-3 py-1.5 text-[12.5px] font-medium text-ink ring-1 ring-ink/10">
+              <li key={area} className="rounded-full bg-deep/85 px-3 py-1.5 text-[12.5px] font-medium text-white ring-1 ring-white/10">
                 {area}
               </li>
             ))}
@@ -262,7 +262,7 @@ function DesignSystemShowcase({
 
   return (
     <div className="mt-12">
-      <div role="tablist" aria-label={content.label} className="flex flex-wrap gap-2 border-b border-ink/15 pb-6">
+      <div role="tablist" aria-label={content.label} className="flex flex-wrap gap-2 border-b border-white/15 pb-6">
         {content.tabs.map((item) => (
           <button
             key={item.id}
@@ -272,7 +272,7 @@ function DesignSystemShowcase({
             onClick={() => setTab(item.id)}
             className={cn(
               'mono-label min-h-11 rounded-full px-5 transition-colors duration-300',
-              tab === item.id ? 'bg-electric text-white' : 'bg-white text-ink/70 ring-1 ring-ink/15 hover:text-ink',
+              tab === item.id ? 'bg-acid text-white' : 'bg-deep text-white/70 ring-1 ring-white/15 hover:text-white',
             )}
           >
             {item.label}
@@ -280,10 +280,10 @@ function DesignSystemShowcase({
         ))}
       </div>
 
-      <div className="mt-8 rounded-[28px] bg-white p-6 ring-1 ring-ink/10 md:p-10">
+      <div className="mt-8 rounded-[28px] bg-deep p-6 ring-1 ring-white/10 md:p-10">
         {tab === 'identity' && (
           <div className="grid gap-8">
-            <p className="max-w-[56ch] text-[16px] leading-[1.6] text-ink/70">{content.identityNote}</p>
+            <p className="max-w-[56ch] text-[16px] leading-[1.6] text-white/70">{content.identityNote}</p>
             <div className="grid gap-4 md:grid-cols-12">
               <div className="flex min-h-[220px] flex-col justify-between rounded-[22px] bg-[#064E3B] p-6 text-white md:col-span-5">
                 <PlaceholderTag tone="dark">{content.logoPlaceholder}</PlaceholderTag>
@@ -296,13 +296,13 @@ function DesignSystemShowcase({
                 {sectors.map((s) => (
                   <div
                     key={s.id}
-                    className="flex min-h-[140px] flex-col justify-between rounded-[20px] border border-dashed border-ink/20 p-4"
+                    className="flex min-h-[140px] flex-col justify-between rounded-[20px] border border-dashed border-white/20 p-4"
                     style={{ backgroundColor: s.surface }}
                   >
                     <span className="size-3 rounded-full" style={{ backgroundColor: s.accent }} />
                     <div>
-                      <p className="font-bold tracking-[-0.015em] text-ink">{s.name}</p>
-                      <p className="mono-label mt-1 text-[10px] text-ink/50">{content.logoPlaceholder}</p>
+                      <p className="font-bold tracking-[-0.015em] text-white">{s.name}</p>
+                      <p className="mono-label mt-1 text-[10px] text-white/50">{content.logoPlaceholder}</p>
                     </div>
                   </div>
                 ))}
@@ -314,14 +314,14 @@ function DesignSystemShowcase({
         {tab === 'colors' && (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {content.colorGroups.map((color) => (
-              <div key={color.name} className="overflow-hidden rounded-[20px] ring-1 ring-ink/10">
+              <div key={color.name} className="overflow-hidden rounded-[20px] ring-1 ring-white/10">
                 <div className="h-36 w-full" style={{ backgroundColor: color.hex }} />
                 <div className="p-4">
                   <p className="font-bold tracking-[-0.015em]">{color.name}</p>
-                  <p dir="ltr" className="mono-label mt-1 text-ink/55">
+                  <p dir="ltr" className="mono-label mt-1 text-white/55">
                     {color.hex}
                   </p>
-                  <p className="mt-2.5 text-[13px] leading-[1.45] text-ink/65">{color.role}</p>
+                  <p className="mt-2.5 text-[13px] leading-[1.45] text-white/65">{color.role}</p>
                 </div>
               </div>
             ))}
@@ -333,8 +333,8 @@ function DesignSystemShowcase({
             {content.typeSpecimens.map((spec) => (
               <div key={spec.role} className="grid gap-3 py-6 md:grid-cols-12 md:items-baseline">
                 <div className="md:col-span-4">
-                  <p className="mono-label text-ink/55">{spec.role}</p>
-                  <p dir="ltr" className="mono-label mt-1 text-electric">
+                  <p className="mono-label text-white/55">{spec.role}</p>
+                  <p dir="ltr" className="mono-label mt-1 text-acid">
                     {spec.meta}
                   </p>
                 </div>
@@ -346,15 +346,15 @@ function DesignSystemShowcase({
 
         {tab === 'components' && (
           <div className="grid gap-8">
-            <p className="max-w-[60ch] text-[15px] leading-[1.6] text-ink/70">{content.componentNote}</p>
+            <p className="max-w-[60ch] text-[15px] leading-[1.6] text-white/70">{content.componentNote}</p>
             <div className="grid gap-6 lg:grid-cols-2">
               {/* Buttons & Controls */}
-              <div className="rounded-[20px] bg-paper p-6 ring-1 ring-ink/10">
-                <p className="mono-label text-ink/50">Buttons, Status & Controls</p>
+              <div className="rounded-[20px] bg-electric p-6 ring-1 ring-white/10">
+                <p className="mono-label text-white/50">Buttons, Status & Controls</p>
                 <div className="mt-5 flex flex-wrap items-center gap-3">
                   <span className="rounded-full bg-[#064E3B] px-5 py-2.5 text-sm font-semibold text-white">Primary Action</span>
-                  <span className="rounded-full bg-electric px-5 py-2.5 text-sm font-semibold text-white">Module Action</span>
-                  <span className="rounded-full border border-ink/25 bg-white px-5 py-2.5 text-sm font-semibold text-ink">Secondary</span>
+                  <span className="rounded-full bg-acid px-5 py-2.5 text-sm font-semibold text-white">Module Action</span>
+                  <span className="rounded-full border border-white/25 bg-deep px-5 py-2.5 text-sm font-semibold text-white">Secondary</span>
                   <button
                     type="button"
                     onClick={() => setSampleToggle((v) => !v)}
@@ -366,31 +366,31 @@ function DesignSystemShowcase({
                   >
                     <span
                       className={cn(
-                        'size-6 rounded-full bg-white transition-transform',
+                        'size-6 rounded-full bg-deep transition-transform',
                         sampleToggle ? 'translate-x-6 rtl:-translate-x-6' : 'translate-x-0',
                       )}
                     />
                   </button>
                 </div>
                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-xl border border-ink/15 bg-white px-3.5 py-2.5 text-sm text-ink/50">Search module records...</div>
-                  <div className="rounded-xl border border-[#064E3B]/40 bg-white px-3.5 py-2.5 text-sm font-medium text-ink">Sector: Food ERP</div>
+                  <div className="rounded-xl border border-white/15 bg-deep px-3.5 py-2.5 text-sm text-white/50">Search module records...</div>
+                  <div className="rounded-xl border border-[#064E3B]/40 bg-deep px-3.5 py-2.5 text-sm font-medium text-white">Sector: Food ERP</div>
                 </div>
               </div>
 
               {/* Table & Card Pattern */}
-              <div className="rounded-[20px] bg-paper p-6 ring-1 ring-ink/10">
-                <p className="mono-label text-ink/50">Dashboard Card & Table Pattern</p>
-                <div className="mt-5 rounded-xl bg-white p-4 ring-1 ring-ink/10">
-                  <div className="flex items-center justify-between border-b border-ink/10 pb-3">
+              <div className="rounded-[20px] bg-electric p-6 ring-1 ring-white/10">
+                <p className="mono-label text-white/50">Dashboard Card & Table Pattern</p>
+                <div className="mt-5 rounded-xl bg-deep p-4 ring-1 ring-white/10">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
                     <span className="text-sm font-semibold">Module Operations Shell</span>
                     <span className="mono-label rounded-full bg-[#ECFDF5] px-2.5 py-1 text-[10px] text-[#065F46]">Active Pattern</span>
                   </div>
                   <div className="mt-3 space-y-2.5">
                     {['Inventory Flow', 'Supplier Orders', 'Branch Sync'].map((row, idx) => (
                       <div key={row} className="flex items-center justify-between text-sm">
-                        <span className="font-medium text-ink/80">{row}</span>
-                        <span className="mono-label text-[10px] text-ink/45">0{idx + 1}</span>
+                        <span className="font-medium text-white/80">{row}</span>
+                        <span className="mono-label text-[10px] text-white/45">0{idx + 1}</span>
                       </div>
                     ))}
                   </div>
@@ -420,8 +420,8 @@ function ScreenPlaceholderFrame({
       type="button"
       onClick={onZoom}
       className={cn(
-        'group relative flex aspect-[16/10] w-full flex-col items-center justify-center overflow-hidden rounded-[24px] bg-white p-6 text-center transition-[border-color,transform] duration-500 ease-expo md:rounded-[30px]',
-        image ? 'border border-ink/10' : 'border border-dashed border-ink/25 hover:border-electric',
+        'group relative flex aspect-[16/10] w-full flex-col items-center justify-center overflow-hidden rounded-[24px] bg-deep p-6 text-center transition-[border-color,transform] duration-500 ease-expo md:rounded-[30px]',
+        image ? 'border border-white/10' : 'border border-dashed border-white/25 hover:border-acid',
       )}
     >
       {image ? (
@@ -440,7 +440,7 @@ function ScreenPlaceholderFrame({
       {!image && <PlaceholderTag className="relative">{category.placeholderLabel}</PlaceholderTag>}
       <span
         className={cn(
-          'mono-label relative mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-white transition-colors duration-300 group-hover:bg-electric',
+          'mono-label relative mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-white transition-colors duration-300 group-hover:bg-acid',
           image && 'absolute bottom-4 end-4 mt-0 bg-ink/85 backdrop-blur-sm',
         )}
       >
@@ -463,20 +463,20 @@ export default function MedarCaseStudy({
   const [zoomTarget, setZoomTarget] = useState<ZoomTarget | null>(null)
 
   return (
-    <div className="bg-paper text-ink">
+    <div className="bg-electric text-white">
       {/* 01 — PROJECT COVER / HERO */}
       <header className="mx-auto max-w-[1680px] px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-16">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="mono-label text-[#064E3B]">{c.cover.eyebrow}</p>
-          <p className="mono-label flex items-center gap-2 text-ink/55">
-            <span aria-hidden="true" className="size-1.5 rounded-full bg-electric" />
+          <p className="mono-label text-acid">{c.cover.eyebrow}</p>
+          <p className="mono-label flex items-center gap-2 text-white/55">
+            <span aria-hidden="true" className="size-1.5 rounded-full bg-acid" />
             {c.cover.scrollCue}
           </p>
         </div>
 
         <h2
           id="case-title"
-          className="mt-6 text-[clamp(3.8rem,13.5vw,14rem)] font-[800] uppercase leading-[0.82] tracking-[-0.03em] text-ink rtl:font-bold rtl:leading-[1.15]"
+          className="mt-6 text-[clamp(3.8rem,13.5vw,14rem)] font-[800] uppercase leading-[0.82] tracking-[-0.03em] text-white rtl:font-bold rtl:leading-[1.15]"
         >
           {c.cover.title}
         </h2>
@@ -486,30 +486,30 @@ export default function MedarCaseStudy({
           disableInView
           lines={c.cover.headline}
           accentFrom={1}
-          accentClass="text-[#064E3B]"
+          accentClass="text-acid"
           className="mt-6 text-[clamp(2rem,4.5vw,4.6rem)] font-[750] uppercase leading-[0.94] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
         />
 
-        <div className="mt-10 grid gap-10 border-t border-ink/15 pt-8 md:mt-14 md:grid-cols-12">
-          <p className="text-[clamp(1.2rem,2vw,1.9rem)] font-medium leading-[1.3] tracking-[-0.01em] text-ink/85 md:col-span-5 rtl:leading-[1.7]">
+        <div className="mt-10 grid gap-10 border-t border-white/15 pt-8 md:mt-14 md:grid-cols-12">
+          <p className="text-[clamp(1.2rem,2vw,1.9rem)] font-medium leading-[1.3] tracking-[-0.01em] text-white/85 md:col-span-5 rtl:leading-[1.7]">
             {c.cover.description}
           </p>
           <dl className="mono-label grid gap-6 sm:grid-cols-2 md:col-span-6 md:col-start-7">
             <div>
-              <dt className="text-ink/45">{c.cover.meta.roleLabel}</dt>
-              <dd className="mt-2 text-ink">{c.cover.meta.role}</dd>
+              <dt className="text-white/45">{c.cover.meta.roleLabel}</dt>
+              <dd className="mt-2 text-white">{c.cover.meta.role}</dd>
             </div>
             <div>
-              <dt className="text-ink/45">{c.cover.meta.industryLabel}</dt>
-              <dd className="mt-2 text-ink">{c.cover.meta.industry}</dd>
+              <dt className="text-white/45">{c.cover.meta.industryLabel}</dt>
+              <dd className="mt-2 text-white">{c.cover.meta.industry}</dd>
             </div>
             <div>
-              <dt className="text-ink/45">{c.cover.meta.scopeLabel}</dt>
-              <dd className="mt-2 text-ink">{c.cover.meta.scope}</dd>
+              <dt className="text-white/45">{c.cover.meta.scopeLabel}</dt>
+              <dd className="mt-2 text-white">{c.cover.meta.scope}</dd>
             </div>
             <div>
-              <dt className="text-ink/45">{c.cover.meta.projectLabel}</dt>
-              <dd className="mt-2 text-ink">{c.cover.meta.project}</dd>
+              <dt className="text-white/45">{c.cover.meta.projectLabel}</dt>
+              <dd className="mt-2 text-white">{c.cover.meta.project}</dd>
             </div>
           </dl>
         </div>
@@ -527,20 +527,20 @@ export default function MedarCaseStudy({
       </header>
 
       {/* 02 — PROJECT OVERVIEW */}
-      <section className="border-t border-ink/10 bg-white py-20 md:py-28">
+      <section className="border-t border-white/10 bg-deep py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.overview.index} className="text-ink/60">
+          <SectionLabel index={c.overview.index} className="text-white/60">
             {c.overview.label}
           </SectionLabel>
           <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:items-end">
             <LineReveal
               lines={c.overview.headline}
               accentFrom={2}
-              accentClass="text-electric"
+              accentClass="text-acid"
               className="text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] lg:col-span-7 rtl:font-bold rtl:leading-[1.25]"
             />
             <Reveal className="lg:col-span-5">
-              <p className="text-[17px] leading-[1.65] text-ink/75 rtl:leading-[1.9]">{c.overview.body}</p>
+              <p className="text-[17px] leading-[1.65] text-white/75 rtl:leading-[1.9]">{c.overview.body}</p>
             </Reveal>
           </div>
           <div className="mt-14">
@@ -566,7 +566,7 @@ export default function MedarCaseStudy({
               <Reveal
                 key={item.num}
                 delay={i * 0.08}
-                className="flex min-h-[260px] flex-col justify-between rounded-[24px] border border-white/15 bg-white/[0.03] p-7 md:p-8"
+                className="flex min-h-[260px] flex-col justify-between rounded-[24px] border border-white/15 bg-deep/[0.03] p-7 md:p-8"
               >
                 <span dir="ltr" className="mono-label text-acid">
                   {item.num} —
@@ -582,20 +582,20 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 04 — PRODUCT VISION & STRATEGY / ARCHITECTURE */}
-      <section className="bg-paper py-20 md:py-28">
+      <section className="bg-electric py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.strategy.index} className="text-ink/60">
+          <SectionLabel index={c.strategy.index} className="text-white/60">
             {c.strategy.label}
           </SectionLabel>
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end">
             <LineReveal
               lines={c.strategy.headline}
               accentFrom={1}
-              accentClass="text-[#064E3B]"
+              accentClass="text-acid"
               className="text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] lg:col-span-7 rtl:font-bold rtl:leading-[1.25]"
             />
             <Reveal className="lg:col-span-5">
-              <p className="text-[17px] leading-[1.65] text-ink/75 rtl:leading-[1.9]">{c.strategy.body}</p>
+              <p className="text-[17px] leading-[1.65] text-white/75 rtl:leading-[1.9]">{c.strategy.body}</p>
             </Reveal>
           </div>
 
@@ -606,15 +606,15 @@ export default function MedarCaseStudy({
                 delay={idx * 0.08}
                 className={cn(
                   'grid gap-6 rounded-[24px] p-6 md:grid-cols-12 md:items-center md:p-8',
-                  idx === 1 ? 'bg-[#064E3B] text-white' : 'bg-white text-ink ring-1 ring-ink/10',
+                  idx === 1 ? 'bg-[#064E3B] text-white' : 'bg-deep text-white ring-1 ring-white/10',
                 )}
               >
                 <div className="md:col-span-4">
-                  <p dir="ltr" className={cn('mono-label', idx === 1 ? 'text-acid' : 'text-electric')}>
+                  <p dir="ltr" className={cn('mono-label', idx === 1 ? 'text-acid' : 'text-acid')}>
                     {layer.step}
                   </p>
                   <h3 className="mt-2 text-2xl font-bold tracking-[-0.02em]">{layer.title}</h3>
-                  <p className={cn('mt-2 text-sm leading-[1.55]', idx === 1 ? 'text-white/75' : 'text-ink/65')}>{layer.subtitle}</p>
+                  <p className={cn('mt-2 text-sm leading-[1.55]', idx === 1 ? 'text-white/75' : 'text-white/65')}>{layer.subtitle}</p>
                 </div>
                 <ul className="flex flex-wrap gap-2 md:col-span-8 md:justify-end">
                   {layer.items.map((item) => (
@@ -622,7 +622,7 @@ export default function MedarCaseStudy({
                       key={item}
                       className={cn(
                         'rounded-full px-4 py-2 text-[13px] font-medium',
-                        idx === 1 ? 'bg-white/10 text-white ring-1 ring-white/20' : 'bg-paper text-ink ring-1 ring-ink/10',
+                        idx === 1 ? 'bg-deep/10 text-white ring-1 ring-white/20' : 'bg-electric text-white ring-1 ring-white/10',
                       )}
                     >
                       {item}
@@ -636,15 +636,15 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 05 — PRODUCT ECOSYSTEM (6 SECTORS) */}
-      <section className="border-t border-ink/10 bg-white py-20 md:py-28">
+      <section className="border-t border-white/10 bg-deep py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.ecosystem.index} className="text-ink/60">
+          <SectionLabel index={c.ecosystem.index} className="text-white/60">
             {c.ecosystem.label}
           </SectionLabel>
           <LineReveal
             lines={c.ecosystem.headline}
             accentFrom={1}
-            accentClass="text-electric"
+            accentClass="text-acid"
             className="mt-8 text-[clamp(2.2rem,5.6vw,6rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
 
@@ -653,7 +653,7 @@ export default function MedarCaseStudy({
               <Reveal
                 key={sector.id}
                 delay={(i % 2) * 0.08}
-                className="flex flex-col justify-between overflow-hidden rounded-[26px] border border-ink/10 p-6 md:p-8"
+                className="flex flex-col justify-between overflow-hidden rounded-[26px] border border-white/10 p-6 md:p-8"
                 // Alternating subtle surface tint per sector
               >
                 <div>
@@ -662,12 +662,12 @@ export default function MedarCaseStudy({
                       <span className="size-2.5 rounded-full" style={{ backgroundColor: sector.accent }} />
                       {pad(i + 1)} — {sector.tagline}
                     </span>
-                    <span className="mono-label rounded-full border border-dashed border-ink/25 px-3 py-1 text-[10px] text-ink/55">
+                    <span className="mono-label rounded-full border border-dashed border-white/25 px-3 py-1 text-[10px] text-white/55">
                       {c.ecosystem.sectorLogoPlaceholder}
                     </span>
                   </div>
                   <h3 className="mt-5 text-3xl font-extrabold uppercase tracking-[-0.02em] md:text-4xl">{sector.name}</h3>
-                  <p className="mt-3 text-[16px] leading-[1.55] text-ink/70">{sector.description}</p>
+                  <p className="mt-3 text-[16px] leading-[1.55] text-white/70">{sector.description}</p>
                   <ul className="mt-5 flex flex-wrap gap-2">
                     {sector.focusAreas.map((area) => (
                       <li key={area} className="rounded-full px-3 py-1.5 text-[12.5px] font-medium" style={{ backgroundColor: sector.surface, color: sector.accent }}>
@@ -688,11 +688,10 @@ export default function MedarCaseStudy({
                       elements: sector.focusAreas,
                     })
                   }
-                  className="group mt-7 flex aspect-[16/9] w-full flex-col items-center justify-center rounded-[18px] border border-dashed border-ink/20 p-5 text-center transition-colors hover:border-ink/45"
-                  style={{ backgroundColor: sector.surface }}
+                  className="group mt-7 flex aspect-[16/9] w-full flex-col items-center justify-center rounded-[18px] border border-dashed border-white/20 bg-deep p-5 text-center transition-colors hover:border-white/45"
                 >
                   <PlaceholderTag>{c.ecosystem.sectorScreenPlaceholder}</PlaceholderTag>
-                  <span className="mono-label mt-3 inline-flex items-center gap-1.5 text-ink/60 group-hover:text-ink">
+                  <span className="mono-label mt-3 inline-flex items-center gap-1.5 text-white/60 group-hover:text-white">
                     {c.screens.zoomLabel}
                     <Arrow direction="up-right" />
                   </span>
@@ -704,15 +703,15 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 06 — UX & PRODUCT DESIGN PROCESS */}
-      <section className="bg-paper py-20 md:py-28">
+      <section className="bg-electric py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.process.index} className="text-ink/60">
+          <SectionLabel index={c.process.index} className="text-white/60">
             {c.process.label}
           </SectionLabel>
           <LineReveal
             lines={c.process.headline}
             accentFrom={1}
-            accentClass="text-[#064E3B]"
+            accentClass="text-acid"
             className="mt-8 text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <ol className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -721,20 +720,20 @@ export default function MedarCaseStudy({
                 as="li"
                 key={stage.num}
                 delay={(i % 3) * 0.08}
-                className="flex flex-col justify-between rounded-[24px] bg-white p-6 ring-1 ring-ink/10 md:p-8"
+                className="flex flex-col justify-between rounded-[24px] bg-deep p-6 ring-1 ring-white/10 md:p-8"
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span dir="ltr" className="mono-label text-electric">
+                    <span dir="ltr" className="mono-label text-acid">
                       {stage.num} —
                     </span>
-                    <span className="mono-label text-[10px] text-ink/45">{stage.deliverable}</span>
+                    <span className="mono-label text-[10px] text-white/45">{stage.deliverable}</span>
                   </div>
                   <h3 className="mt-5 text-2xl font-bold uppercase tracking-[-0.02em]">{stage.title}</h3>
-                  <p className="mt-3 text-[15px] leading-[1.6] text-ink/70 rtl:leading-[1.85]">{stage.text}</p>
+                  <p className="mt-3 text-[15px] leading-[1.6] text-white/70 rtl:leading-[1.85]">{stage.text}</p>
                 </div>
-                <div className="mt-7 rounded-[14px] border border-dashed border-ink/20 bg-paper px-4 py-5 text-center">
-                  <span className="mono-label text-[10px] text-ink/50">{c.process.evidencePlaceholder}</span>
+                <div className="mt-7 rounded-[14px] border border-dashed border-white/20 bg-electric px-4 py-5 text-center">
+                  <span className="mono-label text-[10px] text-white/50">{c.process.evidencePlaceholder}</span>
                 </div>
               </Reveal>
             ))}
@@ -743,20 +742,20 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 07 — DESIGN SYSTEM & BRAND IDENTITY */}
-      <section className="border-t border-ink/10 bg-paper py-20 md:py-28">
+      <section className="border-t border-white/10 bg-electric py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.designSystem.index} className="text-ink/60">
+          <SectionLabel index={c.designSystem.index} className="text-white/60">
             {c.designSystem.label}
           </SectionLabel>
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end">
             <LineReveal
               lines={c.designSystem.headline}
               accentFrom={1}
-              accentClass="text-electric"
+              accentClass="text-acid"
               className="text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] lg:col-span-7 rtl:font-bold rtl:leading-[1.25]"
             />
             <Reveal className="lg:col-span-5">
-              <p className="text-[17px] leading-[1.65] text-ink/75 rtl:leading-[1.9]">{c.designSystem.body}</p>
+              <p className="text-[17px] leading-[1.65] text-white/75 rtl:leading-[1.9]">{c.designSystem.body}</p>
             </Reveal>
           </div>
           <DesignSystemShowcase content={c.designSystem} sectors={c.ecosystem.sectors} />
@@ -764,15 +763,15 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 08 — INSIDE THE PRODUCT (SCREEN SHOWCASE + LIGHTBOX) */}
-      <section className="border-t border-ink/10 bg-white py-20 md:py-28">
+      <section className="border-t border-white/10 bg-deep py-20 md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.screens.index} className="text-ink/60">
+          <SectionLabel index={c.screens.index} className="text-white/60">
             {c.screens.label}
           </SectionLabel>
           <LineReveal
             lines={c.screens.headline}
             accentFrom={1}
-            accentClass="text-[#064E3B]"
+            accentClass="text-acid"
             className="mt-8 text-[clamp(2.6rem,7vw,7.8rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
 
@@ -789,10 +788,10 @@ export default function MedarCaseStudy({
 
               if (cat.layout === 'full') {
                 return (
-                  <Reveal key={cat.code} className="space-y-8 border-t border-ink/15 pt-10">
+                  <Reveal key={cat.code} className="space-y-8 border-t border-white/15 pt-10">
                     <div className="grid gap-8 lg:grid-cols-12">
                       <div className="lg:col-span-5">
-                        <p dir="ltr" className="mono-label text-electric">
+                        <p dir="ltr" className="mono-label text-acid">
                           {cat.code} — {c.screens.label}
                         </p>
                         <h3 className="mt-3 text-[clamp(1.8rem,3.2vw,3.2rem)] font-extrabold uppercase leading-[0.95] tracking-[-0.02em]">
@@ -801,12 +800,12 @@ export default function MedarCaseStudy({
                       </div>
                       <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7">
                         <div>
-                          <p className="mono-label text-ink/45">{c.screens.purposeLabel}</p>
-                          <p className="mt-2 text-[15px] leading-[1.6] text-ink/75">{cat.purpose}</p>
+                          <p className="mono-label text-white/45">{c.screens.purposeLabel}</p>
+                          <p className="mt-2 text-[15px] leading-[1.6] text-white/75">{cat.purpose}</p>
                         </div>
                         <div>
-                          <p className="mono-label text-ink/45">{c.screens.decisionLabel}</p>
-                          <p className="mt-2 text-[15px] leading-[1.6] text-ink/75">{cat.uxDecision}</p>
+                          <p className="mono-label text-white/45">{c.screens.decisionLabel}</p>
+                          <p className="mt-2 text-[15px] leading-[1.6] text-white/75">{cat.uxDecision}</p>
                         </div>
                       </div>
                     </div>
@@ -817,9 +816,9 @@ export default function MedarCaseStudy({
                       onZoom={openZoom}
                     />
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="mono-label me-2 text-ink/45">{c.screens.elementsLabel}:</span>
+                      <span className="mono-label me-2 text-white/45">{c.screens.elementsLabel}:</span>
                       {cat.elements.map((el) => (
-                        <span key={el} className="rounded-full bg-paper px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-ink/10">
+                        <span key={el} className="rounded-full bg-electric px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-white/10">
                           {el}
                         </span>
                       ))}
@@ -830,10 +829,10 @@ export default function MedarCaseStudy({
 
               const textFirst = cat.layout === 'split-left'
               return (
-                <Reveal key={cat.code} className="grid gap-10 border-t border-ink/15 pt-10 lg:grid-cols-12 lg:items-center">
+                <Reveal key={cat.code} className="grid gap-10 border-t border-white/15 pt-10 lg:grid-cols-12 lg:items-center">
                   <div className={cn('space-y-6 lg:col-span-5', !textFirst && 'lg:order-2')}>
                     <div>
-                      <p dir="ltr" className="mono-label text-electric">
+                      <p dir="ltr" className="mono-label text-acid">
                         {cat.code} — {c.screens.label}
                       </p>
                       <h3 className="mt-3 text-[clamp(1.8rem,3vw,3rem)] font-extrabold uppercase leading-[0.96] tracking-[-0.02em]">
@@ -841,16 +840,16 @@ export default function MedarCaseStudy({
                       </h3>
                     </div>
                     <div>
-                      <p className="mono-label text-ink/45">{c.screens.purposeLabel}</p>
-                      <p className="mt-2 text-[15px] leading-[1.6] text-ink/75">{cat.purpose}</p>
+                      <p className="mono-label text-white/45">{c.screens.purposeLabel}</p>
+                      <p className="mt-2 text-[15px] leading-[1.6] text-white/75">{cat.purpose}</p>
                     </div>
                     <div>
-                      <p className="mono-label text-ink/45">{c.screens.decisionLabel}</p>
-                      <p className="mt-2 text-[15px] leading-[1.6] text-ink/75">{cat.uxDecision}</p>
+                      <p className="mono-label text-white/45">{c.screens.decisionLabel}</p>
+                      <p className="mt-2 text-[15px] leading-[1.6] text-white/75">{cat.uxDecision}</p>
                     </div>
                     <ul className="flex flex-wrap gap-2 pt-2">
                       {cat.elements.map((el) => (
-                        <li key={el} className="rounded-full bg-paper px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-ink/10">
+                        <li key={el} className="rounded-full bg-electric px-3.5 py-1.5 text-[12.5px] font-medium ring-1 ring-white/10">
                           {el}
                         </li>
                       ))}
@@ -872,25 +871,25 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 09 — DESIGN DECISIONS */}
-      <section className="bg-paper py-20 md:py-28">
+      <section className="bg-acid py-20 text-electric md:py-28">
         <div className="mx-auto max-w-[1680px] px-5 md:px-10">
-          <SectionLabel index={c.decisions.index} className="text-ink/60">
+          <SectionLabel index={c.decisions.index} className="text-electric/60">
             {c.decisions.label}
           </SectionLabel>
           <LineReveal
             lines={c.decisions.headline}
             accentFrom={1}
-            accentClass="text-electric"
+            accentClass="text-deep"
             className="mt-8 text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {c.decisions.items.map((item, i) => (
-              <Reveal key={item.num} delay={(i % 3) * 0.06} className="rounded-[24px] bg-white p-6 ring-1 ring-ink/10 md:p-8">
-                <span dir="ltr" className="mono-label text-[#064E3B]">
+              <Reveal key={item.num} delay={(i % 3) * 0.06} className="rounded-[24px] bg-white/70 p-6 ring-1 ring-electric/15 md:p-8">
+                <span dir="ltr" className="mono-label text-deep">
                   {item.num}
                 </span>
                 <h3 className="mt-4 text-xl font-bold tracking-[-0.015em]">{item.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-ink/70 rtl:leading-[1.85]">{item.reasoning}</p>
+                <p className="mt-3 text-[15px] leading-[1.6] text-electric/75 rtl:leading-[1.85]">{item.reasoning}</p>
               </Reveal>
             ))}
           </div>
@@ -914,7 +913,7 @@ export default function MedarCaseStudy({
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
             {c.ecosystem.sectors.map((s) => (
-              <div key={s.id} className="rounded-[20px] border border-white/20 bg-white/10 p-5 backdrop-blur-sm">
+              <div key={s.id} className="rounded-[20px] border border-white/20 bg-deep/10 p-5 backdrop-blur-sm">
                 <span className="mono-label text-acid">{s.tagline}</span>
                 <p className="mt-3 text-lg font-bold">{s.name}</p>
               </div>
@@ -965,7 +964,7 @@ export default function MedarCaseStudy({
             <button
               type="button"
               onClick={onClose}
-              className="flex flex-col items-center justify-center rounded-[20px] bg-white/10 p-6 text-center transition-colors hover:bg-white hover:text-ink"
+              className="flex flex-col items-center justify-center rounded-[20px] bg-deep/10 p-6 text-center transition-colors hover:bg-deep hover:text-white"
             >
               <span className="mono-label">{c.reflection.backLabel}</span>
             </button>

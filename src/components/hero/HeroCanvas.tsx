@@ -6,28 +6,28 @@ import Sculpture, { type SculptureProps } from './Sculpture'
 
 /**
  * A procedural photo studio: a neutral dome, overhead and frontal softboxes for
- * silver highlights, crisp strip lights, a dark floor for contrast and a brand-blue
- * backdrop and bounce so the chrome picks up the electric blue around it.
+ * silver highlights, crisp strip lights, a dark floor for contrast and a brand-green
+ * backdrop and bounce so the chrome picks up the forest green around it.
  */
 function Studio({ compact }: { compact: boolean }) {
   return (
     <Environment resolution={compact ? 128 : 256} frames={1}>
       <mesh scale={40}>
         <sphereGeometry args={[1, 48, 24]} />
-        <meshBasicMaterial color="#3a3f62" side={THREE.BackSide} toneMapped={false} />
+        <meshBasicMaterial color="#2c3a2e" side={THREE.BackSide} toneMapped={false} />
       </mesh>
       <mesh position={[0, -9, 0]} rotation-x={-Math.PI / 2}>
         <circleGeometry args={[30, 48]} />
         <meshBasicMaterial color="#06060f" side={THREE.DoubleSide} toneMapped={false} />
       </mesh>
-      <Lightformer form="rect" color="#1600e8" intensity={1.6} position={[0, 0, -12]} scale={[30, 14, 1]} />
+      <Lightformer form="rect" color="#254f29" intensity={1.6} position={[0, 0, -12]} scale={[30, 14, 1]} />
       <Lightformer form="rect" intensity={3.2} position={[0, 9, 2]} scale={[16, 8, 1]} />
       <Lightformer form="rect" intensity={1.7} position={[0, 4, 12]} scale={[18, 5, 1]} />
       <Lightformer form="rect" intensity={1.1} position={[0, 0, 14]} scale={[24, 3, 1]} />
       <Lightformer form="rect" intensity={5} position={[-8, 1, 4]} scale={[1, 16, 1]} />
       <Lightformer form="rect" intensity={5} position={[8, 0, 3]} scale={[0.8, 16, 1]} />
       <Lightformer form="rect" intensity={3} position={[-4, -3, 9]} scale={[6, 0.6, 1]} />
-      <Lightformer form="rect" color="#3b2cff" intensity={1.4} position={[0, -6, 8]} scale={[20, 4, 1]} />
+      <Lightformer form="rect" color="#b7f04f" intensity={1.2} position={[0, -6, 8]} scale={[20, 4, 1]} />
       <Lightformer form="ring" intensity={8} position={[5, 5, 9]} scale={2.4} />
       <Lightformer form="circle" intensity={3} position={[-6, 5, 7]} scale={1.4} />
     </Environment>

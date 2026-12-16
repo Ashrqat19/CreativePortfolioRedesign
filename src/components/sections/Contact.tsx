@@ -38,7 +38,7 @@ export default function Contact() {
       <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-[30%] start-1/2 size-[70vw] -translate-x-1/2 rounded-full bg-[#3a24ff] opacity-40 blur-[120px] rtl:translate-x-1/2"
+        className="pointer-events-none absolute -top-[30%] start-1/2 size-[70vw] -translate-x-1/2 rounded-full bg-[#d2ff5c] opacity-30 blur-[120px] rtl:translate-x-1/2"
       />
       <div className="relative mx-auto max-w-[1680px] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-32">
         <SectionLabel index="08" className="text-white/75">

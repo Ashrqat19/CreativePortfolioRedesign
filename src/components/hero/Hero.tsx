@@ -158,7 +158,7 @@ export default function Hero() {
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(85%_65%_at_50%_45%,rgba(52,30,255,0.9)_0%,rgba(22,0,232,0)_65%),radial-gradient(120%_80%_at_50%_115%,rgba(10,0,150,0.9)_0%,rgba(16,0,201,0)_60%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(85%_65%_at_50%_45%,rgba(190,245,90,0.34)_0%,rgba(210,255,92,0)_65%),radial-gradient(120%_80%_at_50%_115%,rgba(12,34,18,0.92)_0%,rgba(27,59,31,0)_60%)]"
           />
           <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
 
