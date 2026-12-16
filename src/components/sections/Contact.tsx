@@ -36,10 +36,6 @@ export default function Contact() {
       className="relative z-10 -mt-10 overflow-hidden rounded-t-[28px] bg-acid text-white md:-mt-14 md:rounded-t-[48px]"
     >
       <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-[30%] start-1/2 size-[70vw] -translate-x-1/2 rounded-full bg-white opacity-25 blur-[120px] rtl:translate-x-1/2"
-      />
       <div className="relative mx-auto max-w-[1680px] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-32">
         <SectionLabel index="08" className="text-white/70">
           {t.contact.label}
