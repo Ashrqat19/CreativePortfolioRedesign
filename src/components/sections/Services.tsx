@@ -45,7 +45,7 @@ function ServiceRow({
             dir="ltr"
             className={cn(
               'mono-label relative tabular-nums transition-colors duration-300',
-              open ? 'text-acid' : 'text-white/45 group-hover:text-acid',
+              open ? 'text-lime' : 'text-white/45 group-hover:text-lime',
             )}
           >
             {pad(index + 1)}
@@ -57,7 +57,7 @@ function ServiceRow({
             aria-hidden="true"
             className={cn(
               'relative grid size-10 place-items-center rounded-full border transition-[rotate,background-color,border-color,color] duration-500 ease-expo md:size-14',
-              open ? 'rotate-45 border-acid bg-acid text-ink' : 'border-white/25 text-white group-hover:border-white',
+              open ? 'rotate-45 border-lime bg-lime text-ink' : 'border-white/25 text-white group-hover:border-white',
             )}
           >
             <span className="absolute h-px w-3.5 bg-current md:w-4" />
@@ -93,7 +93,7 @@ function ServiceRow({
                   {capabilities.map((capability) => (
                     <li
                       key={capability}
-                      className="rounded-full border border-white/20 px-4 py-2 text-[14px] transition-colors duration-300 hover:border-acid hover:text-acid"
+                      className="rounded-full border border-white/20 px-4 py-2 text-[14px] transition-colors duration-300 hover:border-lime hover:text-lime"
                     >
                       {capability}
                     </li>
