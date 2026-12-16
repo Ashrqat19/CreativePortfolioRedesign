@@ -9,7 +9,7 @@ type Size = 'md' | 'hero' | 'lg' | 'xl'
 const VARIANTS: Record<Variant, { base: string; fill: string; hover: string }> = {
   light: { base: 'bg-white text-electric', fill: 'bg-ink', hover: 'group-hover:text-white' },
   'outline-light': {
-    base: 'border border-white/45 text-white',
+    base: 'border border-white/75 text-white',
     fill: 'bg-white',
     hover: 'group-hover:text-electric',
   },
