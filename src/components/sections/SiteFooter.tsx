@@ -11,7 +11,7 @@ export default function SiteFooter() {
   const year = new Date().getFullYear()
 
   return (
-    <footer data-theme="blue" data-nav="contact" className="relative -mt-px overflow-hidden bg-electric text-white">
+    <footer data-theme="light" data-nav="contact" className="relative -mt-px overflow-hidden bg-electric text-white">
       <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
       <div className="relative px-3 md:px-5">
         <FitText text="ASHRQAT MAHER®" className="font-[800] uppercase leading-[0.82] tracking-[-0.025em]" />

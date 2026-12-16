@@ -85,7 +85,7 @@ export default function Sculpture({ progress, pointer, reduced, compact }: Sculp
   const materials = useMemo(
     () => ({
       chrome: new THREE.MeshPhysicalMaterial({
-        color: '#eef1f6',
+        color: '#f4f2ea',
         metalness: 1,
         roughness: 0.06,
         envMapIntensity: 1.2,
@@ -93,7 +93,7 @@ export default function Sculpture({ progress, pointer, reduced, compact }: Sculp
         clearcoatRoughness: 0.03,
       }),
       satin: new THREE.MeshPhysicalMaterial({
-        color: '#c9ced8',
+        color: '#d9d7ca',
         metalness: 1,
         roughness: 0.26,
         envMapIntensity: 1.1,

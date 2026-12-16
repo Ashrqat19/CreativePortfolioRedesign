@@ -30,18 +30,18 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      data-theme="blue"
+      data-theme="light"
       data-nav="contact"
       aria-labelledby="contact-title"
-      className="relative z-10 -mt-10 overflow-hidden rounded-t-[28px] bg-electric text-white md:-mt-14 md:rounded-t-[48px]"
+      className="relative z-10 -mt-10 overflow-hidden rounded-t-[28px] bg-acid text-electric md:-mt-14 md:rounded-t-[48px]"
     >
       <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-[30%] start-1/2 size-[70vw] -translate-x-1/2 rounded-full bg-[#d2ff5c] opacity-30 blur-[120px] rtl:translate-x-1/2"
+        className="pointer-events-none absolute -top-[30%] start-1/2 size-[70vw] -translate-x-1/2 rounded-full bg-white opacity-60 blur-[120px] rtl:translate-x-1/2"
       />
       <div className="relative mx-auto max-w-[1680px] px-5 pb-20 pt-20 md:px-10 md:pb-28 md:pt-32">
-        <SectionLabel index="08" className="text-white/75">
+        <SectionLabel index="08" className="text-electric/70">
           {t.contact.label}
         </SectionLabel>
         <LineReveal
@@ -57,7 +57,7 @@ export default function Contact() {
             <p className="text-[clamp(1.25rem,1.9vw,1.8rem)] font-medium leading-[1.3] tracking-[-0.01em] rtl:leading-[1.7]">
               {t.contact.statement[0]}
             </p>
-            <p className="mt-4 text-[clamp(1.25rem,1.9vw,1.8rem)] leading-[1.3] tracking-[-0.01em] text-white/70 rtl:leading-[1.7]">
+            <p className="mt-4 text-[clamp(1.25rem,1.9vw,1.8rem)] leading-[1.3] tracking-[-0.01em] text-electric/70 rtl:leading-[1.7]">
               {t.contact.statement[1]}
             </p>
           </Reveal>
@@ -70,9 +70,9 @@ export default function Contact() {
           </Reveal>
         </div>
 
-        <div className="mt-20 grid gap-12 border-t border-white/20 pt-10 md:mt-28 md:grid-cols-12 md:gap-6">
+        <div className="mt-20 grid gap-12 border-t border-electric/20 pt-10 md:mt-28 md:grid-cols-12 md:gap-6">
           <div className="md:col-span-7">
-            <p className="mono-label text-white/60">{t.contact.email}</p>
+            <p className="mono-label text-electric/55">{t.contact.email}</p>
             <div className="mt-4 flex flex-wrap items-center gap-4">
               <a
                 href={mailto()}
@@ -84,17 +84,17 @@ export default function Contact() {
               <button
                 type="button"
                 onClick={copyEmail}
-                className="mono-label min-h-11 rounded-full border border-white/35 px-4 transition-colors duration-300 hover:bg-white hover:text-electric"
+                className="mono-label min-h-11 rounded-full border border-electric/35 px-4 transition-colors duration-300 hover:bg-electric hover:text-acid"
               >
                 <span aria-live="polite">{copied ? t.contact.copied : t.contact.copy}</span>
               </button>
             </div>
           </div>
           <div className="md:col-span-4 md:col-start-9">
-            <p className="mono-label text-white/60">{t.contact.social}</p>
-            <ul className="mt-4 border-t border-white/20">
+            <p className="mono-label text-electric/55">{t.contact.social}</p>
+            <ul className="mt-4 border-t border-electric/20">
               {SOCIALS.map((social) => (
-                <li key={social.label} className="border-b border-white/20">
+                <li key={social.label} className="border-b border-electric/20">
                   <a
                     href={social.href}
                     target="_blank"

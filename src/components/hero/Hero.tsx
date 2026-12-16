@@ -150,15 +150,15 @@ export default function Hero() {
   }
 
   return (
-    <section id="top" ref={wrapperRef} data-theme="blue" aria-labelledby="hero-title" className="relative h-[220svh] bg-ink">
+    <section id="top" ref={wrapperRef} data-theme="light" aria-labelledby="hero-title" className="relative h-[220svh] bg-ink">
       <div className="sticky top-0 h-[100svh] overflow-hidden">
         <div
           ref={stageRef}
-          className="relative flex h-full w-full origin-[50%_35%] flex-col overflow-hidden bg-electric text-white will-change-transform"
+          className="relative flex h-full w-full origin-[50%_35%] flex-col overflow-hidden bg-acid text-electric will-change-transform"
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(85%_65%_at_50%_45%,rgba(190,245,90,0.34)_0%,rgba(210,255,92,0)_65%),radial-gradient(120%_80%_at_50%_115%,rgba(12,34,18,0.92)_0%,rgba(27,59,31,0)_60%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(85%_65%_at_50%_45%,rgba(255,255,255,0.5)_0%,rgba(255,255,255,0)_65%),radial-gradient(120%_80%_at_50%_115%,rgba(27,59,31,0.42)_0%,rgba(27,59,31,0)_62%)]"
           />
           <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.09]" />
 
@@ -166,7 +166,7 @@ export default function Hero() {
 
           <div
             ref={topRef}
-            className="mono-label relative z-40 grid grid-cols-2 gap-x-4 gap-y-2.5 px-5 text-white/80 md:grid-cols-12 md:px-8"
+            className="mono-label relative z-40 grid grid-cols-2 gap-x-4 gap-y-2.5 px-5 text-electric/75 md:grid-cols-12 md:px-8"
           >
             <p data-hero-fade className="col-span-2 max-w-[30ch] md:col-span-5 md:max-w-none">
               {t.hero.label}
@@ -191,7 +191,7 @@ export default function Hero() {
             {/* Soft contact shadow so the sculpture appears to float in front of the type. */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute left-1/2 top-[66%] z-[15] h-[10%] w-[30%] -translate-x-1/2 rounded-[50%] bg-[#05006a] opacity-30 blur-[56px]"
+              className="pointer-events-none absolute left-1/2 top-[66%] z-[15] h-[10%] w-[30%] -translate-x-1/2 rounded-[50%] bg-[#1b3b1f] opacity-25 blur-[56px]"
             />
 
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 -inset-y-[20%] z-20">
@@ -241,7 +241,7 @@ export default function Hero() {
             </p>
             <p
               data-hero-fade
-              className="max-w-[40ch] text-[14px] leading-[1.5] text-white/75 md:col-span-4 md:col-start-6 md:text-[15px] max-md:[@media(max-height:720px)]:hidden"
+              className="max-w-[40ch] text-[14px] leading-[1.5] text-electric/70 md:col-span-4 md:col-start-6 md:text-[15px] max-md:[@media(max-height:720px)]:hidden"
             >
               {t.hero.statement}
             </p>
@@ -255,7 +255,7 @@ export default function Hero() {
                 </Cta>
               </Magnetic>
               <Magnetic className="w-full md:w-auto">
-                <Cta href="#contact" onClick={goTo('#contact')} variant="outline-light" size="hero" arrow={false} className="w-full md:w-auto">
+                <Cta href="#contact" onClick={goTo('#contact')} variant="outline-dark" size="hero" arrow={false} className="w-full md:w-auto">
                   {t.hero.ctaSecondary}
                 </Cta>
               </Magnetic>
