@@ -15,10 +15,10 @@ const en: Content = {
     word: 'Design',
     stack: ['Des', 'ign'],
     weaveIndex: 3,
-    srTitle: 'Ashrqat Maher — independent product designer and digital product builder',
-    label: 'Independent Product Designer & Digital Product Builder',
+    srTitle: 'Ashrqat Maher — product design engineer, design systems and design-to-code',
+    label: 'Product Design Engineer — Design Systems · Design-to-Code · Arabic RTL',
     available: 'Available for work',
-    location: 'Based in Assiut, Egypt',
+    location: 'Open to remote — Egypt',
     lines: ['I design.', 'I build.', 'I make it happen.'],
     statement:
       'Turning ambitious ideas into meaningful digital products through strategy, design, and technology.',
@@ -29,12 +29,12 @@ const en: Content = {
   intro: {
     label: 'Introduction',
     headline: ["I don't just", 'design screens.', 'I build digital', 'experiences.'],
-    lead: "I'm Ashrqat, a Product Designer and Digital Product Builder with 5+ years of experience transforming complex ideas into scalable digital products.",
+    lead: "I'm Ashrqat, a Product Design Engineer with 6 years of experience turning complex ideas into scalable digital products — design systems, design-to-code, and bilingual Arabic/English interfaces.",
     paragraphs: [
       'My work sits at the intersection of product strategy, user experience, visual design, technology, and AI-powered development.',
       'From early product discovery to design systems, interactive prototypes, and functional digital experiences, I approach every project with a product-first mindset.',
     ],
-    signature: 'Ashrqat Maher — Product Designer & Builder',
+    signature: 'Ashrqat Maher — Product Design Engineer',
     cards: [
       { title: 'Think', text: 'Understanding users, business challenges, and product opportunities.' },
       { title: 'Design', text: 'Creating intuitive interfaces, scalable systems, and meaningful experiences.' },
@@ -208,7 +208,7 @@ const en: Content = {
   achievements: {
     label: 'Experience & achievements',
     items: [
-      { from: 0, to: 5, suffix: '+', trail: 'Years', text: 'Professional design experience.' },
+      { from: 0, to: 6, suffix: '+', trail: 'Years', text: 'Professional design experience.' },
       { from: 0, to: 20, suffix: '+', trail: 'Projects', text: 'Across digital products and creative experiences.' },
       { lead: 'Top', from: 99, to: 10, suffix: '%', text: 'Uxcel Global Designer Assessment Ranking.' },
       { from: 12, to: 2, prefix: '#', trail: 'Globally', text: 'Uxcel Design Excellence — UI Design.' },
@@ -233,7 +233,7 @@ const en: Content = {
     portraitAlt: 'Portrait of Ashrqat Maher smiling, wearing glasses and a light hijab',
     caption: 'Fig. 01 — Ashrqat Maher, Assiut (EG)',
     hint: 'Hover for colour',
-    ring: 'Ashrqat Maher® — Product Designer — Digital Product Builder — ',
+    ring: 'Ashrqat Maher® — Product Design Engineer — Design Systems — Design-to-Code — ',
     hi: 'Hi',
   },
   approach: {
