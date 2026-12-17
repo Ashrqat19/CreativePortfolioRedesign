@@ -4,7 +4,7 @@ import { pad } from '@/lib/cn'
 import LineReveal from '@/components/ui/LineReveal'
 import Reveal from '@/components/ui/Reveal'
 import SectionLabel from '@/components/ui/SectionLabel'
-import portrait from '@/assets/portrait-ashrqat.avif'
+import portrait from '@/assets/portrait-ashrqat.png'
 
 function Portrait() {
   const { t } = useLang()
@@ -37,7 +37,7 @@ function Portrait() {
               height={1000}
               loading="lazy"
               decoding="async"
-              className="portrait-tone h-full w-full scale-[1.06] object-cover object-[50%_42%] contrast-[1.06] grayscale transition-[filter,scale] duration-[900ms] ease-expo group-hover:scale-[1.1] group-hover:grayscale-0"
+              className="portrait-tone h-full w-full object-contain contrast-[1.06] grayscale transition-[filter] duration-[900ms] ease-expo group-hover:grayscale-0"
             />
           </div>
           <svg

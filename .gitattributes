@@ -147,3 +147,6 @@
 
 # Public static assets must ship as real bytes: Vercel does not fetch LFS objects.
 public/** !filter !diff !merge
+
+# Shipped portrait asset must ship as real bytes (Vercel does not fetch LFS objects).
+src/assets/portrait-ashrqat.png !filter !diff !merge -text
