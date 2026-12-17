@@ -33,11 +33,11 @@ function Portrait() {
             <img
               src={portrait}
               alt={t.about.portraitAlt}
-              width={956}
+              width={1000}
               height={1000}
               loading="lazy"
               decoding="async"
-              className="portrait-tone h-full w-full object-contain contrast-[1.06] grayscale transition-[filter] duration-[900ms] ease-expo group-hover:grayscale-0"
+              className="portrait-tone h-full w-full object-contain contrast-[1.06] grayscale transition-[filter,scale] duration-[900ms] ease-expo group-hover:scale-[1.04] group-hover:grayscale-0"
             />
           </div>
           <svg
