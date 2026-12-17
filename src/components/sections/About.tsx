@@ -12,55 +12,58 @@ function Portrait() {
 
   return (
     <figure className="group relative mx-auto w-full max-w-[560px]">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] bg-electric">
-        <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.1]" />
-        <svg aria-hidden="true" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full text-white">
-          <g fill="none" stroke="currentColor" strokeOpacity="0.16">
-            <circle cx="200" cy="250" r="196" />
-            <circle cx="200" cy="250" r="240" strokeDasharray="2 6" />
-            <path d="M200 0v500M0 250h400" />
-          </g>
-        </svg>
+      <div className="relative aspect-[4/5]">
+        <div className="absolute inset-0 overflow-hidden rounded-[28px] bg-electric">
+          <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.1]" />
+          <svg aria-hidden="true" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full text-white">
+            <g fill="none" stroke="currentColor" strokeOpacity="0.16">
+              <circle cx="200" cy="270" r="196" />
+              <circle cx="200" cy="270" r="240" strokeDasharray="2 6" />
+              <path d="M200 0v500M0 270h400" />
+            </g>
+          </svg>
+          <span
+            aria-hidden="true"
+            dir="ltr"
+            className="absolute -bottom-[0.22em] left-[-0.03em] select-none text-[clamp(8rem,16vw,14rem)] font-[800] leading-none tracking-[-0.04em] text-white/[0.07]"
+          >
+            AM®
+          </span>
+          <div className="absolute left-1/2 top-[54%] aspect-square w-[78%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full">
+            <img
+              src={portrait}
+              alt={t.about.portraitAlt}
+              width={956}
+              height={1000}
+              loading="lazy"
+              decoding="async"
+              className="portrait-tone h-full w-full scale-[1.06] object-cover object-[50%_42%] contrast-[1.06] grayscale transition-[filter,scale] duration-[900ms] ease-expo group-hover:scale-[1.1] group-hover:grayscale-0"
+            />
+          </div>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 200 200"
+            className="pointer-events-none absolute left-1/2 top-[54%] w-[95%] -translate-x-1/2 -translate-y-1/2 animate-spin-slower text-white"
+          >
+            <defs>
+              <path id={ringId} d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0" />
+            </defs>
+            <text fill="currentColor" fontFamily="Geist Mono, ui-monospace, monospace" fontSize="6.2" className="uppercase" direction="ltr">
+              <textPath href={`#${ringId}`} textLength="552" lengthAdjust="spacing">
+                {t.about.ring}
+              </textPath>
+            </text>
+          </svg>
+        </div>
+
         <span
           aria-hidden="true"
-          dir="ltr"
-          className="absolute -bottom-[0.22em] left-[-0.03em] select-none text-[clamp(8rem,16vw,14rem)] font-[800] leading-none tracking-[-0.04em] text-white/[0.07]"
+          className="absolute z-10 -top-[2.8%] end-[3.9%] grid size-[16.4%] rotate-[-12deg] place-items-center rounded-full bg-lime text-[clamp(20px,4.6vw,30px)] font-[800] tracking-[-0.02em] text-ink transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110"
         >
-          AM®
+          {t.about.hi}
         </span>
-        <div className="absolute left-1/2 top-1/2 aspect-square w-[76%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full">
-          <img
-            src={portrait}
-            alt={t.about.portraitAlt}
-            width={956}
-            height={1000}
-            loading="lazy"
-            decoding="async"
-            className="portrait-tone h-full w-full scale-[1.06] object-cover object-[50%_42%] contrast-[1.06] grayscale transition-[filter,scale] duration-[900ms] ease-expo group-hover:scale-[1.1] group-hover:grayscale-0"
-          />
-        </div>
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 200 200"
-          className="pointer-events-none absolute left-1/2 top-1/2 w-[112%] -translate-x-1/2 -translate-y-1/2 animate-spin-slower text-white"
-        >
-          <defs>
-            <path id={ringId} d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0" />
-          </defs>
-          <text fill="currentColor" fontFamily="Geist Mono, ui-monospace, monospace" fontSize="6.2" className="uppercase" direction="ltr">
-            <textPath href={`#${ringId}`} textLength="552" lengthAdjust="spacing">
-              {t.about.ring}
-            </textPath>
-          </text>
-        </svg>
       </div>
 
-      <span
-        aria-hidden="true"
-        className="absolute -top-[3.5%] end-[6%] grid size-[17%] rotate-[-12deg] place-items-center rounded-full bg-acid text-[clamp(18px,4.4vw,26px)] font-[800] tracking-[-0.02em] text-white transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110"
-      >
-        {t.about.hi}
-      </span>
       <figcaption className="mono-label mt-4 flex justify-between gap-4 text-white/50">
         <span>{t.about.caption}</span>
         <span className="hidden [@media(hover:hover)]:inline">{t.about.hint}</span>
