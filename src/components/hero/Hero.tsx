@@ -255,6 +255,15 @@ export default function Hero() {
                   {t.hero.ctaSecondary}
                 </Cta>
               </Magnetic>
+              <a
+                data-hero-fade
+                href="/Ashrqat-Maher-CV.pdf"
+                download="Ashrqat-Maher-CV.pdf"
+                className="mono-label inline-flex items-center justify-center gap-2 border-b border-white/40 pb-1.5 text-[11px] uppercase tracking-[0.08em] text-white/80 transition-colors hover:border-lime hover:text-lime md:self-end"
+              >
+                {t.hero.ctaCv}
+                <span aria-hidden="true">↓</span>
+              </a>
             </div>
           </div>
 

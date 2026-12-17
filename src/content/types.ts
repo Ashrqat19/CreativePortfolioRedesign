@@ -52,6 +52,7 @@ export interface Content {
     statement: string
     ctaPrimary: string
     ctaSecondary: string
+    ctaCv: string
   }
   intro: {
     label: string

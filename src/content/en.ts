@@ -24,6 +24,7 @@ const en: Content = {
       'Turning ambitious ideas into meaningful digital products through strategy, design, and technology.',
     ctaPrimary: 'Explore my work',
     ctaSecondary: "Let's collaborate",
+    ctaCv: 'Download CV',
   },
   intro: {
     label: 'Introduction',
