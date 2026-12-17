@@ -45,7 +45,7 @@ function ServiceRow({
             dir="ltr"
             className={cn(
               'mono-label relative tabular-nums transition-colors duration-300',
-              open ? 'text-lime' : 'text-white/45 group-hover:text-lime',
+              open ? 'text-lime' : 'text-white/65 group-hover:text-lime',
             )}
           >
             {pad(index + 1)}

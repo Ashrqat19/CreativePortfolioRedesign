@@ -1,13 +1,13 @@
 import type { ArchiveId, ProjectId } from './types'
 import { PREVIOUS_PORTFOLIO } from './links'
-import chatbot from '@/assets/archive/chatbot.webp'
-import vitera from '@/assets/archive/vitera.webp'
-import ctp from '@/assets/archive/ctp.webp'
-import social from '@/assets/archive/social-posters.webp'
-import benna from '@/assets/archive/benna.webp'
-import gadwala from '@/assets/archive/gadwala.webp'
-import idsc from '@/assets/archive/idsc.webp'
-import biko from '@/assets/archive/biko.webp'
+import chatbot from '@/assets/archive/chatbot.avif'
+import vitera from '@/assets/archive/vitera.avif'
+import ctp from '@/assets/archive/ctp.avif'
+import social from '@/assets/archive/social-posters.avif'
+import benna from '@/assets/archive/benna.avif'
+import gadwala from '@/assets/archive/gadwala.avif'
+import idsc from '@/assets/archive/idsc.avif'
+import biko from '@/assets/archive/biko.avif'
 
 export const PROJECT_ORDER: ProjectId[] = ['medar', 'karzoun', 'noto', 'vlt']
 

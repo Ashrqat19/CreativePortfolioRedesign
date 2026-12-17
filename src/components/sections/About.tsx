@@ -4,7 +4,7 @@ import { pad } from '@/lib/cn'
 import LineReveal from '@/components/ui/LineReveal'
 import Reveal from '@/components/ui/Reveal'
 import SectionLabel from '@/components/ui/SectionLabel'
-import portrait from '@/assets/portrait-ashrqat.webp'
+import portrait from '@/assets/portrait-ashrqat.avif'
 
 function Portrait() {
   const { t } = useLang()

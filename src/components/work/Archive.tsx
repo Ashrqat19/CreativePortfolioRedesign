@@ -83,7 +83,7 @@ export default function Archive() {
                   {pad(i + 1)}
                 </span>
                 <span className="min-w-0">
-                  <span className="block truncate text-[clamp(1.15rem,2.3vw,2.3rem)] font-semibold tracking-[0.03em] transition-[translate,color] duration-500 ease-expo group-hover:translate-x-2 group-hover:text-vivid rtl:group-hover:-translate-x-2">
+                  <span className="block text-[clamp(1.15rem,2.3vw,2.3rem)] md:truncate font-semibold tracking-[0.03em] transition-[translate,color] duration-500 ease-expo group-hover:translate-x-2 group-hover:text-vivid rtl:group-hover:-translate-x-2">
                     {copy.name}
                   </span>
                   <span className="mono-label mt-1 block text-ink/50 md:hidden">{copy.discipline}</span>
