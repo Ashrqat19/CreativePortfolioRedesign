@@ -41,7 +41,7 @@ export default function Nav() {
     <>
       <a
         href="#main"
-        className="mono-label fixed start-4 top-4 z-[90] -translate-y-24 rounded-full bg-acid px-4 py-3 text-ink transition-transform focus:translate-y-0"
+        className="mono-label fixed start-4 top-4 z-[90] -translate-y-24 rounded-full bg-acid px-4 py-3 text-white transition-transform focus:translate-y-0"
       >
         {t.nav.skip}
       </a>

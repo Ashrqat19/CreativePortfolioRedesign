@@ -110,7 +110,7 @@ export default function ProjectCard({
           <div
             ref={cursor}
             aria-hidden="true"
-            className="mono-label pointer-events-none absolute left-0 top-0 z-20 -ml-12 -mt-12 hidden size-24 place-items-center rounded-full bg-acid text-[12px] font-medium text-ink opacity-0 md:grid"
+            className="mono-label pointer-events-none absolute left-0 top-0 z-20 -ml-12 -mt-12 hidden size-24 place-items-center rounded-full bg-acid text-[12px] font-medium text-white opacity-0 md:grid"
           >
             {t.work.view}
           </div>

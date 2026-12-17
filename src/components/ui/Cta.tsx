@@ -15,7 +15,7 @@ const VARIANTS: Record<Variant, { base: string; fill: string; hover: string }> =
   },
   dark: { base: 'bg-lime text-ink', fill: 'bg-electric', hover: 'group-hover:text-white' },
   'outline-dark': { base: 'border border-ink/25 text-ink', fill: 'bg-ink', hover: 'group-hover:text-white' },
-  acid: { base: 'bg-acid text-ink', fill: 'bg-white', hover: 'group-hover:text-ink' },
+  acid: { base: 'bg-acid text-white', fill: 'bg-white', hover: 'group-hover:text-ink' },
 }
 
 const SIZES: Record<Size, string> = {

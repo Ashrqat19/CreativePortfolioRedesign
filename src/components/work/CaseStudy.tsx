@@ -205,7 +205,7 @@ function CaseStudyPanel({
                 >
                   {t.work.projects[nextId].name}
                 </span>
-                <span className="grid size-16 shrink-0 place-items-center rounded-full bg-acid text-[26px] text-ink md:size-24 md:text-[36px]">
+                <span className="grid size-16 shrink-0 place-items-center rounded-full bg-acid text-[26px] text-white md:size-24 md:text-[36px]">
                   <ArrowSwap />
                 </span>
               </span>

@@ -54,7 +54,7 @@ function Portrait() {
       </div>
       <span
         aria-hidden="true"
-        className="absolute -top-5 end-5 grid size-20 rotate-[-12deg] place-items-center rounded-full bg-acid text-[24px] font-[800] tracking-[-0.02em] text-ink transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110 md:size-24 md:text-[28px]"
+        className="absolute -top-5 end-5 grid size-20 rotate-[-12deg] place-items-center rounded-full bg-acid text-[24px] font-[800] tracking-[-0.02em] text-white transition-[rotate,scale] duration-700 ease-expo group-hover:rotate-[10deg] group-hover:scale-110 md:size-24 md:text-[28px]"
       >
         {t.about.hi}
       </span>

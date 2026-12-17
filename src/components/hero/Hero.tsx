@@ -187,7 +187,7 @@ export default function Hero() {
             {/* Soft contact shadow so the sculpture appears to float in front of the type. */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute left-1/2 top-[66%] z-[15] h-[10%] w-[30%] -translate-x-1/2 rounded-[50%] bg-[#1b3b1f] opacity-25 blur-[56px]"
+              className="pointer-events-none absolute left-1/2 top-[66%] z-[15] h-[10%] w-[30%] -translate-x-1/2 rounded-[50%] bg-[#4F10FD] opacity-25 blur-[56px]"
             />
 
             <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 -inset-y-[20%] z-20">

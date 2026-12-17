@@ -156,8 +156,8 @@ function InteractiveEcosystemDiagram({
                 </g>
               )
             })}
-            <circle cx={340} cy={240} r={82} fill="none" stroke="#064E3B" strokeOpacity={0.22} />
-            <circle cx={340} cy={240} r={66} fill="#064E3B" />
+            <circle cx={340} cy={240} r={82} fill="none" stroke="#4F10FD" strokeOpacity={0.22} />
+            <circle cx={340} cy={240} r={66} fill="#4F10FD" />
             <text x={340} y={238} textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="800">
               MEDAR
             </text>
@@ -285,7 +285,7 @@ function DesignSystemShowcase({
           <div className="grid gap-8">
             <p className="max-w-[56ch] text-[16px] leading-[1.6] text-ink/70">{content.identityNote}</p>
             <div className="grid gap-4 md:grid-cols-12">
-              <div className="flex min-h-[220px] flex-col justify-between rounded-[22px] bg-[#064E3B] p-6 text-white md:col-span-5">
+              <div className="flex min-h-[220px] flex-col justify-between rounded-[22px] bg-[#4F10FD] p-6 text-white md:col-span-5">
                 <PlaceholderTag tone="dark">{content.logoPlaceholder}</PlaceholderTag>
                 <div>
                   <p className="text-4xl font-extrabold tracking-[-0.02em]">MEDAR</p>
@@ -352,7 +352,7 @@ function DesignSystemShowcase({
               <div className="rounded-[20px] bg-paper p-6 ring-1 ring-ink/10">
                 <p className="mono-label text-ink/50">Buttons, Status & Controls</p>
                 <div className="mt-5 flex flex-wrap items-center gap-3">
-                  <span className="rounded-full bg-[#064E3B] px-5 py-2.5 text-sm font-semibold text-white">Primary Action</span>
+                  <span className="rounded-full bg-[#4F10FD] px-5 py-2.5 text-sm font-semibold text-white">Primary Action</span>
                   <span className="rounded-full bg-electric px-5 py-2.5 text-sm font-semibold text-white">Module Action</span>
                   <span className="rounded-full border border-ink/25 bg-white px-5 py-2.5 text-sm font-semibold text-ink">Secondary</span>
                   <button
@@ -361,7 +361,7 @@ function DesignSystemShowcase({
                     aria-pressed={sampleToggle}
                     className={cn(
                       'inline-flex h-8 w-14 items-center rounded-full p-1 transition-colors',
-                      sampleToggle ? 'bg-[#064E3B]' : 'bg-ink/20',
+                      sampleToggle ? 'bg-[#4F10FD]' : 'bg-ink/20',
                     )}
                   >
                     <span
@@ -374,7 +374,7 @@ function DesignSystemShowcase({
                 </div>
                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
                   <div className="rounded-xl border border-ink/15 bg-white px-3.5 py-2.5 text-sm text-ink/50">Search module records...</div>
-                  <div className="rounded-xl border border-[#064E3B]/40 bg-white px-3.5 py-2.5 text-sm font-medium text-ink">Sector: Food ERP</div>
+                  <div className="rounded-xl border border-[#4F10FD]/40 bg-white px-3.5 py-2.5 text-sm font-medium text-ink">Sector: Food ERP</div>
                 </div>
               </div>
 
@@ -384,7 +384,7 @@ function DesignSystemShowcase({
                 <div className="mt-5 rounded-xl bg-white p-4 ring-1 ring-ink/10">
                   <div className="flex items-center justify-between border-b border-ink/10 pb-3">
                     <span className="text-sm font-semibold">Module Operations Shell</span>
-                    <span className="mono-label rounded-full bg-[#ECFDF5] px-2.5 py-1 text-[10px] text-[#065F46]">Active Pattern</span>
+                    <span className="mono-label rounded-full bg-[#EDE9FE] px-2.5 py-1 text-[10px] text-[#4F10FD]">Active Pattern</span>
                   </div>
                   <div className="mt-3 space-y-2.5">
                     {['Inventory Flow', 'Supplier Orders', 'Branch Sync'].map((row, idx) => (
@@ -467,7 +467,7 @@ export default function MedarCaseStudy({
       {/* 01 — PROJECT COVER / HERO */}
       <header className="mx-auto max-w-[1680px] px-5 pb-16 pt-10 md:px-10 md:pb-24 md:pt-16">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="mono-label text-[#064E3B]">{c.cover.eyebrow}</p>
+          <p className="mono-label text-[#4F10FD]">{c.cover.eyebrow}</p>
           <p className="mono-label flex items-center gap-2 text-ink/55">
             <span aria-hidden="true" className="size-1.5 rounded-full bg-electric" />
             {c.cover.scrollCue}
@@ -486,7 +486,7 @@ export default function MedarCaseStudy({
           disableInView
           lines={c.cover.headline}
           accentFrom={1}
-          accentClass="text-[#064E3B]"
+          accentClass="text-[#4F10FD]"
           className="mt-6 text-[clamp(2rem,4.5vw,4.6rem)] font-[750] uppercase leading-[0.94] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
         />
 
@@ -558,7 +558,7 @@ export default function MedarCaseStudy({
           <LineReveal
             lines={c.challenge.headline}
             accentFrom={2}
-            accentClass="text-acid"
+            accentClass="text-lime"
             className="mt-8 text-[clamp(2.2rem,5.6vw,6rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <div className="mt-14 grid gap-5 md:grid-cols-3">
@@ -568,7 +568,7 @@ export default function MedarCaseStudy({
                 delay={i * 0.08}
                 className="flex min-h-[260px] flex-col justify-between rounded-[24px] border border-white/15 bg-white/[0.03] p-7 md:p-8"
               >
-                <span dir="ltr" className="mono-label text-acid">
+                <span dir="ltr" className="mono-label text-lime">
                   {item.num} —
                 </span>
                 <div className="mt-8">
@@ -591,7 +591,7 @@ export default function MedarCaseStudy({
             <LineReveal
               lines={c.strategy.headline}
               accentFrom={1}
-              accentClass="text-[#064E3B]"
+              accentClass="text-[#4F10FD]"
               className="text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] lg:col-span-7 rtl:font-bold rtl:leading-[1.25]"
             />
             <Reveal className="lg:col-span-5">
@@ -606,11 +606,11 @@ export default function MedarCaseStudy({
                 delay={idx * 0.08}
                 className={cn(
                   'grid gap-6 rounded-[24px] p-6 md:grid-cols-12 md:items-center md:p-8',
-                  idx === 1 ? 'bg-[#064E3B] text-white' : 'bg-white text-ink ring-1 ring-ink/10',
+                  idx === 1 ? 'bg-[#4F10FD] text-white' : 'bg-white text-ink ring-1 ring-ink/10',
                 )}
               >
                 <div className="md:col-span-4">
-                  <p dir="ltr" className={cn('mono-label', idx === 1 ? 'text-acid' : 'text-electric')}>
+                  <p dir="ltr" className={cn('mono-label', idx === 1 ? 'text-lime' : 'text-electric')}>
                     {layer.step}
                   </p>
                   <h3 className="mt-2 text-2xl font-bold tracking-[-0.02em]">{layer.title}</h3>
@@ -712,7 +712,7 @@ export default function MedarCaseStudy({
           <LineReveal
             lines={c.process.headline}
             accentFrom={1}
-            accentClass="text-[#064E3B]"
+            accentClass="text-[#4F10FD]"
             className="mt-8 text-[clamp(2.2rem,5.4vw,5.8rem)] font-[800] uppercase leading-[0.9] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <ol className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -772,7 +772,7 @@ export default function MedarCaseStudy({
           <LineReveal
             lines={c.screens.headline}
             accentFrom={1}
-            accentClass="text-[#064E3B]"
+            accentClass="text-[#4F10FD]"
             className="mt-8 text-[clamp(2.6rem,7vw,7.8rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
 
@@ -886,7 +886,7 @@ export default function MedarCaseStudy({
           <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {c.decisions.items.map((item, i) => (
               <Reveal key={item.num} delay={(i % 3) * 0.06} className="rounded-[24px] bg-white p-6 ring-1 ring-ink/10 md:p-8">
-                <span dir="ltr" className="mono-label text-[#064E3B]">
+                <span dir="ltr" className="mono-label text-[#4F10FD]">
                   {item.num}
                 </span>
                 <h3 className="mt-4 text-xl font-bold tracking-[-0.015em]">{item.title}</h3>
@@ -898,7 +898,7 @@ export default function MedarCaseStudy({
       </section>
 
       {/* 10 — FINAL EXPERIENCE */}
-      <section className="relative overflow-hidden bg-[#064E3B] py-20 text-white md:py-32">
+      <section className="relative overflow-hidden bg-[#4F10FD] py-20 text-white md:py-32">
         <div aria-hidden="true" className="noise pointer-events-none absolute inset-0 opacity-[0.08]" />
         <div className="relative mx-auto max-w-[1680px] px-5 md:px-10">
           <SectionLabel index={c.finalShowcase.index} className="text-white/70">
@@ -907,7 +907,7 @@ export default function MedarCaseStudy({
           <LineReveal
             lines={c.finalShowcase.headline}
             accentFrom={2}
-            accentClass="text-acid"
+            accentClass="text-lime"
             className="mt-8 text-[clamp(2.4rem,6.5vw,7.4rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <p className="mt-8 max-w-[52ch] text-[17px] leading-[1.6] text-white/80">{c.finalShowcase.caption}</p>
@@ -915,7 +915,7 @@ export default function MedarCaseStudy({
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
             {c.ecosystem.sectors.map((s) => (
               <div key={s.id} className="rounded-[20px] border border-white/20 bg-white/10 p-5 backdrop-blur-sm">
-                <span className="mono-label text-acid">{s.tagline}</span>
+                <span className="mono-label text-lime">{s.tagline}</span>
                 <p className="mt-3 text-lg font-bold">{s.name}</p>
               </div>
             ))}
@@ -932,7 +932,7 @@ export default function MedarCaseStudy({
           <LineReveal
             lines={c.reflection.headline}
             accentFrom={1}
-            accentClass="text-acid"
+            accentClass="text-lime"
             className="mt-8 text-[clamp(2.4rem,5.8vw,6.4rem)] font-[800] uppercase leading-[0.88] tracking-[-0.025em] rtl:font-bold rtl:leading-[1.25]"
           />
           <p className="mt-8 max-w-[60ch] text-[clamp(1.15rem,1.8vw,1.6rem)] leading-[1.45] text-white/80 rtl:leading-[1.8]">
@@ -943,7 +943,7 @@ export default function MedarCaseStudy({
             <p className="text-[clamp(2.8rem,7vw,6.5rem)] font-[800] uppercase leading-none tracking-[-0.03em] text-white">
               {c.reflection.signatureTitle}
             </p>
-            <p className="mono-label mt-3 text-acid">{c.reflection.signatureSub}</p>
+            <p className="mono-label mt-3 text-lime">{c.reflection.signatureSub}</p>
           </div>
 
           <nav
@@ -953,10 +953,10 @@ export default function MedarCaseStudy({
             <button
               type="button"
               onClick={() => onNavigate('vlt')}
-              className="group flex flex-col items-start rounded-[20px] border border-white/15 p-6 text-start transition-colors hover:border-acid"
+              className="group flex flex-col items-start rounded-[20px] border border-white/15 p-6 text-start transition-colors hover:border-lime"
             >
               <span className="mono-label text-white/50">{c.reflection.prevLabel}</span>
-              <span className="mt-3 inline-flex items-center gap-3 text-2xl font-bold tracking-[-0.02em] group-hover:text-acid">
+              <span className="mt-3 inline-flex items-center gap-3 text-2xl font-bold tracking-[-0.02em] group-hover:text-lime">
                 <Arrow className="rotate-180" />
                 VLT Brand
               </span>
@@ -973,10 +973,10 @@ export default function MedarCaseStudy({
             <button
               type="button"
               onClick={() => onNavigate('karzoun')}
-              className="group flex flex-col items-end rounded-[20px] border border-white/15 p-6 text-end transition-colors hover:border-acid"
+              className="group flex flex-col items-end rounded-[20px] border border-white/15 p-6 text-end transition-colors hover:border-lime"
             >
               <span className="mono-label text-white/50">{c.reflection.nextLabel}</span>
-              <span className="mt-3 inline-flex items-center gap-3 text-2xl font-bold tracking-[-0.02em] group-hover:text-acid">
+              <span className="mt-3 inline-flex items-center gap-3 text-2xl font-bold tracking-[-0.02em] group-hover:text-lime">
                 Karzoun
                 <ArrowSwap />
               </span>
